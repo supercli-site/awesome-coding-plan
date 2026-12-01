@@ -1957,6 +1957,160 @@
     "platformId": "opencode"
   },
   {
+    "id": "dl-new-free",
+    "vendor": "dl.new",
+    "name": "dl.new Free",
+    "region": "global",
+    "kind": "free",
+    "price": {
+      "amount": 0,
+      "currency": "USD",
+      "period": "none",
+      "firstPeriodAmount": null,
+      "note": null
+    },
+    "models": [
+      "DeepSeek V4.1 Flash"
+    ],
+    "quota": "10M DeepSeek tokens/week (95.5% caching applied), no card",
+    "quotaWindow": {
+      "fiveHours": null,
+      "week": "10M DeepSeek tokens",
+      "month": null
+    },
+    "tokenAllowance": {
+      "amount": 10,
+      "unit": "million-tokens",
+      "period": "week",
+      "model": "DeepSeek V4.1 Flash"
+    },
+    "multimodal": null,
+    "buyUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "sourceUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "verifiedAt": "2026-12-01",
+    "status": "active",
+    "confidence": "high",
+    "notes": "Token figures assume 95.5% caching applied. Hard weekly limits per model with fallback to DeepSeek, no overage charges.",
+    "quotaUnit": "tokens",
+    "platformId": "dl-new"
+  },
+  {
+    "id": "dl-new-starter",
+    "vendor": "dl.new",
+    "name": "dl.new Starter",
+    "region": "global",
+    "kind": "coding-plan",
+    "price": {
+      "amount": 7,
+      "currency": "USD",
+      "period": "month",
+      "firstPeriodAmount": null,
+      "note": null
+    },
+    "models": [
+      "DeepSeek V4.1 Flash"
+    ],
+    "quota": "~62M DeepSeek tokens/week (95.5% caching applied)",
+    "quotaWindow": {
+      "fiveHours": null,
+      "week": "~62M DeepSeek tokens",
+      "month": null
+    },
+    "tokenAllowance": {
+      "amount": 62,
+      "unit": "million-tokens",
+      "period": "week",
+      "model": "DeepSeek V4.1 Flash"
+    },
+    "multimodal": null,
+    "buyUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "sourceUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "verifiedAt": "2026-12-01",
+    "status": "active",
+    "confidence": "high",
+    "notes": "Token figures assume 95.5% caching applied. Hard weekly limits per model with fallback to DeepSeek, no overage charges.",
+    "quotaUnit": "tokens",
+    "platformId": "dl-new"
+  },
+  {
+    "id": "dl-new-plus",
+    "vendor": "dl.new",
+    "name": "dl.new Plus",
+    "region": "global",
+    "kind": "coding-plan",
+    "price": {
+      "amount": 20,
+      "currency": "USD",
+      "period": "month",
+      "firstPeriodAmount": null,
+      "note": null
+    },
+    "models": [
+      "DeepSeek V4.1 Flash",
+      "Kimi K3.1"
+    ],
+    "quota": "~300M DeepSeek + ~1.5M Kimi tokens/week (95.5% caching applied)",
+    "quotaWindow": {
+      "fiveHours": null,
+      "week": "~300M DeepSeek + ~1.5M Kimi tokens",
+      "month": null
+    },
+    "tokenAllowance": {
+      "amount": 300,
+      "unit": "million-tokens",
+      "period": "week",
+      "model": "DeepSeek V4.1 Flash"
+    },
+    "multimodal": null,
+    "buyUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "sourceUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "verifiedAt": "2026-12-01",
+    "status": "active",
+    "confidence": "high",
+    "notes": "Token figures assume 95.5% caching applied. Hard weekly limits per model with fallback to DeepSeek, no overage charges.",
+    "quotaUnit": "tokens",
+    "platformId": "dl-new"
+  },
+  {
+    "id": "dl-new-max",
+    "vendor": "dl.new",
+    "name": "dl.new Max",
+    "region": "global",
+    "kind": "coding-plan",
+    "price": {
+      "amount": 60,
+      "currency": "USD",
+      "period": "month",
+      "firstPeriodAmount": null,
+      "note": null
+    },
+    "models": [
+      "DeepSeek V4.1 Flash",
+      "Kimi K3.1"
+    ],
+    "quota": "~1B DeepSeek + ~4M Kimi tokens/week (95.5% caching applied)",
+    "quotaWindow": {
+      "fiveHours": null,
+      "week": "~1B DeepSeek + ~4M Kimi tokens",
+      "month": null
+    },
+    "tokenAllowance": {
+      "amount": 1000,
+      "unit": "million-tokens",
+      "period": "week",
+      "model": "DeepSeek V4.1 Flash"
+    },
+    "multimodal": null,
+    "buyUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "sourceUrl": "https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+    "verifiedAt": "2026-12-01",
+    "status": "active",
+    "confidence": "high",
+    "notes": "Token figures assume 95.5% caching applied. Hard weekly limits per model with fallback to DeepSeek, no overage charges.",
+    "quotaUnit": "tokens",
+    "platformId": "dl-new"
+  },
+  {
     "id": "amp-hobby",
     "vendor": "Amp",
     "name": "Amp Hobby",

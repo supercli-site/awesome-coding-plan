@@ -151,6 +151,10 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **OpenCode Go** | OpenCode | $10/月 | Per-model monthly dollar limits (e.g. GLM-5.3 $15, GLM-5.3-Flash $60) | GLM-5.3、Kimi K3、DeepSeek V4、MiniMax M3、Qwen3.8 | ✅ | [直达](https://opencode.ai/go) | [官方](https://opencode.ai/docs/go/) |
 | **OpenCode Go Plus** | OpenCode | $40/月 | Higher per-model limits than Go (exact values not extracted) | GLM-5.3、Kimi K3、DeepSeek V4 | ✅ | [直达](https://opencode.ai/go) | [官方](https://opencode.ai/docs/go/) |
 | **OpenCode Zen free models** | OpenCode | $0 | Limited-time free models; otherwise PAYG +4.6%+$0.31 per credit purchase | GLM-5.3-Flash Free、DeepSeek V4.1 Flash Free、Big Pickle | ✅ | [直达](https://opencode.ai/zen) | [官方](https://opencode.ai/docs/zen/) |
+| **dl.new Free** | dl.new | $0 | 10M DeepSeek tokens/week (95.5% caching applied), no card | DeepSeek V4.1 Flash | — | [直达](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) | [官方](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) |
+| **dl.new Starter** | dl.new | $7/月 | ~62M DeepSeek tokens/week (95.5% caching applied) | DeepSeek V4.1 Flash | — | [直达](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) | [官方](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) |
+| **dl.new Plus** | dl.new | $20/月 | ~300M DeepSeek + ~1.5M Kimi tokens/week (95.5% caching applied) | DeepSeek V4.1 Flash、Kimi K3.1 | — | [直达](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) | [官方](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) |
+| **dl.new Max** | dl.new | $60/月 | ~1B DeepSeek + ~4M Kimi tokens/week (95.5% caching applied) | DeepSeek V4.1 Flash、Kimi K3.1 | — | [直达](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) | [官方](https://dl.new/pricing?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46) |
 | **Amp Hobby** | Amp | $0 | Pay-as-you-go hosted orbs; unlimited self-hosted; no Amp token fees | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
 | **Amp Individual (Megawatt)** | Amp | $20/月 | 45,000 orb minutes; tokens from your own ChatGPT/Claude subs or keys | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
 | **OpenRouter free models** | OpenRouter | $0 | 20 req/min, 50 req/day; 1,000/day after buying ≥$10 credits | :free models | ✅ | [直达](https://openrouter.ai) | [官方](https://openrouter.ai/pricing) |
@@ -325,8 +329,8 @@ pnpm check     # 校验数据门禁
 ## 数据说明
 
 - 排行快照共 137 个模型档位，采集于 2026-11-30
-- 套餐条目 118 条，API 价格条目 53 条
-- 最后一次核实：2026-11-26
+- 套餐条目 122 条，API 价格条目 53 条
+- 最后一次核实：2026-12-01
 
 ---
 

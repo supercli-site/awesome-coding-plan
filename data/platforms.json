@@ -206,6 +206,14 @@
       "note": "开源编码 Agent，Zen 档位为聚合额度"
     },
     {
+      "id": "dl-new",
+      "name": "dl.new",
+      "url": "https://dl.new/?utm_source=awesome-coding-plan&utm_medium=listing&utm_campaign=growth-46",
+      "offering": "reseller",
+      "bundle": "model-access",
+      "note": "Flat-rate coding agent plan on open models (DeepSeek V4.1 Flash, Kimi K3.1), one key"
+    },
+    {
       "id": "ollama",
       "name": "Ollama",
       "url": "https://ollama.com/pricing",
