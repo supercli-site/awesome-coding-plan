@@ -46,10 +46,10 @@
       ],
       "priciest": [
         "meta-muse-wonder",
+        "gemini-4-argon",
         "claude-opus-5-5",
         "kimi-k3",
-        "gpt-5-3-codex",
-        "gemini-4-argon"
+        "gpt-5-3-codex"
       ]
     },
     "models": {
@@ -3126,10 +3126,10 @@
       "model": "gemini-4-argon",
       "region": "global",
       "originalCurrency": "USD",
-      "inputCny": 13.4138,
-      "outputCny": 67.069,
-      "cacheHitCny": 0.67069,
-      "blendedCny": 26.8276,
+      "inputCny": 26.8276,
+      "outputCny": 134.138,
+      "cacheHitCny": 1.34138,
+      "blendedCny": 53.6552,
       "confidence": "high",
       "platformId": "google",
       "offering": "first-party",

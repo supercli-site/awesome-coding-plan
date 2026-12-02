@@ -109,7 +109,7 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **Google AI Pro** | Google | $19.99/月 | Jules 100 tasks/24h, 15 concurrent; Antigravity higher rate limits + AI credit pool; consumer Gemini CLI access ended 2026-06-18 | Gemini 4 Argon | ✅ | [直达](https://gemini.google/subscriptions/) | [官方](https://gemini.google/subscriptions/) |
 | **Google AI Ultra** | Google | $99.99/月 | $99.99 = 5x AI Pro; $199.99 = 20x AI Pro; Jules 300 tasks/24h, 60 concurrent; consumer Gemini CLI access ended 2026-06-18 | Gemini 4 Argon | ✅ | [直达](https://gemini.google/subscriptions/) | [官方](https://gemini.google/subscriptions/) |
 | **Gemini CLI（旧个人免费登录档）** | Google | 已停售（历史价 $0） | 历史免费额度为 Google 账号每日 1,000 次；2026-06-18 起消费者登录停止服务，迁移至 Antigravity CLI | Gemini (Flash/Pro, per quota) | ✅ | — | [官方](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) |
-| **Antigravity Individual** | Google | $0 | Baseline agent quota refreshed weekly; 跨 App/CLI/IDE 扩展/Python SDK 使用，可并行后台 agent、子 agent、浏览器使用与定时任务 | Gemini 4 Hydrogen、Gemini 3.8 Flash、Claude Sonnet 4.6、Claude Opus 4.6、GPT-OSS-120b | ✅ | [直达](https://antigravity.google/pricing) | [官方](https://antigravity.google/pricing) |
+| **Antigravity Individual** | Google | $0 | Baseline agent quota refreshed weekly; 跨 App/CLI/IDE 扩展/Python SDK 使用，可并行后台 agent、子 agent、浏览器使用与定时任务 | Gemini 4 Hydrogen | ✅ | [直达](https://antigravity.google/pricing) | [官方](https://antigravity.google/pricing) |
 | **Jules (free)** | Google | $0 | 15 tasks per rolling 24h, 3 concurrent | Gemini | ✅ | [直达](https://jules.google) | [官方](https://jules.google/docs/usage-limits/) |
 | **Copilot Free** | GitHub | $0 | 2,000 completions/month; limited chat & agent usage | Claude Haiku 4.5、GPT-5 mini | ✅ | [直达](https://github.com/features/copilot/plans) | [官方](https://github.com/features/copilot/plans) |
 | **Copilot Pro** | GitHub | $10/月 | $15/mo total GitHub AI Credits (1 credit=$0.01); unlimited completions; Claude Code & Codex agents | Multiple (Claude/GPT/Gemini) | ✅ | [直达](https://github.com/features/copilot/plans) | [官方](https://github.com/features/copilot/plans) |
@@ -213,7 +213,7 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **gpt-6.1-sol** | OpenAI | $2 | $10 | $0.10 | — | [直达](https://platform.openai.com/settings/organization/billing) | [官方](https://developers.openai.com/api/docs/pricing) |
 | **gpt-6.1-terra** | OpenAI | $1 | $5 | $0.05 | — | [直达](https://platform.openai.com/settings/organization/billing) | [官方](https://developers.openai.com/api/docs/pricing) |
 | **gpt-5.3-codex** | OpenAI | $1.75 | $14 | $0.17 | — | [直达](https://platform.openai.com/settings/organization/billing) | [官方](https://developers.openai.com/api/docs/pricing) |
-| **gemini-4-argon** | Google | $2 | $10 | $0.10 | 1M | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
+| **gemini-4-argon** | Google | $4 | $20 | $0.20 | 1M | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
 | **gemini-3.8-flash** | Google | $0.75 | $3.75 | $0.07 | — | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
 | **gemini-3.5-flash-lite** | Google | $0.30 | $2.50 | $0.03 | — | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
 | **grok-4.7** | xAI | $2 | $6 | $0.50 | 500K | [直达](https://console.x.ai) | [官方](https://docs.x.ai/developers/pricing) |
@@ -326,7 +326,7 @@ pnpm check     # 校验数据门禁
 
 - 排行快照共 137 个模型档位，采集于 2026-12-01
 - 套餐条目 118 条，API 价格条目 53 条
-- 最后一次核实：2026-11-26
+- 最后一次核实：2026-12-02
 
 ---
 
