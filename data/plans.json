@@ -353,7 +353,7 @@
     "multimodal": true,
     "buyUrl": "https://gemini.google/subscriptions/",
     "sourceUrl": "https://gemini.google/subscriptions/",
-    "verifiedAt": "2026-11-17",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "官方独立可订阅档。2x Free 用量；160+ 国家/地区可购。含 Gemini 4 Hydrogen；不含 Gemini 4 Argon（Argon 属 Pro/Ultra，官方横幅明确：Looking for Gemini 4 Argon? Select AI Pro or AI Ultra）。此前误将 Argon 计入本档，已更正。",
@@ -374,9 +374,10 @@
       "note": null
     },
     "models": [
-      "Gemini 4 Argon"
+      "Gemini 4 Neon",
+      "Gemini 4 Hydrogen"
     ],
-    "quota": "Jules 100 tasks/24h, 15 concurrent; Antigravity higher rate limits + AI credit pool; consumer Gemini CLI access ended 2026-06-18",
+    "quota": "用量上限为免费版的 4 倍；Google Antigravity 入门档 agent 模型限速；Jules 100 tasks/24h, 15 concurrent；consumer Gemini CLI access ended 2026-06-18",
     "quotaWindow": {
       "fiveHours": null,
       "week": null,
@@ -386,10 +387,10 @@
     "multimodal": true,
     "buyUrl": "https://gemini.google/subscriptions/",
     "sourceUrl": "https://gemini.google/subscriptions/",
-    "verifiedAt": "2026-11-17",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "Sources: https://gemini.google/subscriptions/, https://geminicli.com/docs/resources/quota-and-pricing/, https://jules.google/docs/usage-limits/, https://antigravity.google/pricing. US price; SGD 28.99 in SG",
+    "notes": "US 官方价 $19.99/月。Includes Gemini 4 Neon / Gemini 4 Hydrogen（不含 Argon，Argon 属 API 弃用模型）。150+ 国家可购。来源 https://gemini.google/subscriptions/",
     "quotaUnit": "credits",
     "platformId": "google"
   },
@@ -407,9 +408,11 @@
       "note": "Starting at $99.99; $199.99 tier = 20x Pro"
     },
     "models": [
-      "Gemini 4 Argon"
+      "Gemini 4 Carbon",
+      "Gemini 4 Neon",
+      "Gemini 4 Hydrogen"
     ],
-    "quota": "$99.99 = 5x AI Pro; $199.99 = 20x AI Pro; Jules 300 tasks/24h, 60 concurrent; consumer Gemini CLI access ended 2026-06-18",
+    "quota": "$99.99 = 5x AI Pro；$199.99 = 20x AI Pro；Jules 300 tasks/24h, 60 concurrent；consumer Gemini CLI access ended 2026-06-18",
     "quotaWindow": {
       "fiveHours": null,
       "week": null,
@@ -419,10 +422,10 @@
     "multimodal": true,
     "buyUrl": "https://gemini.google/subscriptions/",
     "sourceUrl": "https://gemini.google/subscriptions/",
-    "verifiedAt": "2026-11-17",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "Sources: https://geminicli.com/docs/resources/quota-and-pricing/, https://jules.google/docs/usage-limits/ 官方注明旗舰模型为 Gemini 4 Carbon，含 Argon 最高访问。",
+    "notes": "Starting at $99.99/月；旗舰模型为 Gemini 4 Carbon（含 Neon/Hydrogen 最高访问）。150+ 国家可购。来源 https://gemini.google/subscriptions/",
     "quotaUnit": "multiplier",
     "platformId": "google"
   },
@@ -485,7 +488,7 @@
     "multimodal": true,
     "buyUrl": "https://antigravity.google/pricing",
     "sourceUrl": "https://antigravity.google/pricing",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "免费档 $0：官方 Models included 现仅列 Gemini 4 Hydrogen。此前列出的 Gemini 3.8 Flash、Claude Sonnet 4.6、Claude Opus 4.6、GPT-OSS-120b 今日已不在免费档模型清单。",
@@ -2880,13 +2883,22 @@
       "note": "日常价"
     },
     "models": [
+      "Auto",
+      "hy4-flash",
+      "hy4",
       "hy4-preview",
-      "deepseek-v4.1-flash",
-      "deepseek-v4-pro",
-      "glm-5.3",
-      "kimi-k3",
+      "deepseek-v4.1-flash-1017",
+      "deepseek-v4-pro-0813",
+      "minimax-m3.1-flash",
       "minimax-m3",
-      "mimo-v2.6-flash"
+      "glm-5.4",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "kimi-k3.1-pro",
+      "kimi-k2.7-code",
+      "kimi-k3",
+      "mimo-v2.6-flash",
+      "glm-5.2"
     ],
     "quota": "每订阅月780积分",
     "quotaWindow": {
@@ -2898,10 +2910,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月），已按官方活动页核实。模型 id 为页面展示名的转写，以控制台为准；quotaWindow.month 单位为积分",
+    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月）。通用 Token Plan 四档共用同一模型库（官方文档 1823/130060）；新增 GLM-5.4、GLM-5.3-Flash、Kimi K3.1 Pro、Kimi K2.7 Code、MiniMax-M3.1-Flash、Auto；hy4-preview 将于 2026-12-07 下线。",
     "quotaUnit": "credits",
     "platformId": "tencent-cloud"
   },
@@ -2919,13 +2931,22 @@
       "note": "日常价"
     },
     "models": [
+      "Auto",
+      "hy4-flash",
+      "hy4",
       "hy4-preview",
-      "deepseek-v4.1-flash",
-      "deepseek-v4-pro",
-      "glm-5.3",
-      "kimi-k3",
+      "deepseek-v4.1-flash-1017",
+      "deepseek-v4-pro-0813",
+      "minimax-m3.1-flash",
       "minimax-m3",
-      "mimo-v2.6-flash"
+      "glm-5.4",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "kimi-k3.1-pro",
+      "kimi-k2.7-code",
+      "kimi-k3",
+      "mimo-v2.6-flash",
+      "glm-5.2"
     ],
     "quota": "每订阅月1,980积分",
     "quotaWindow": {
@@ -2937,10 +2958,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月），已按官方活动页核实。模型 id 为页面展示名的转写，以控制台为准；quotaWindow.month 单位为积分",
+    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月）。通用 Token Plan 四档共用同一模型库（官方文档 1823/130060）；新增 GLM-5.4、GLM-5.3-Flash、Kimi K3.1 Pro、Kimi K2.7 Code、MiniMax-M3.1-Flash、Auto；hy4-preview 将于 2026-12-07 下线。",
     "quotaUnit": "credits",
     "platformId": "tencent-cloud"
   },
@@ -2958,13 +2979,22 @@
       "note": "日常价"
     },
     "models": [
+      "Auto",
+      "hy4-flash",
+      "hy4",
       "hy4-preview",
-      "deepseek-v4.1-flash",
-      "deepseek-v4-pro",
-      "glm-5.3",
-      "kimi-k3",
+      "deepseek-v4.1-flash-1017",
+      "deepseek-v4-pro-0813",
+      "minimax-m3.1-flash",
       "minimax-m3",
-      "mimo-v2.6-flash"
+      "glm-5.4",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "kimi-k3.1-pro",
+      "kimi-k2.7-code",
+      "kimi-k3",
+      "mimo-v2.6-flash",
+      "glm-5.2"
     ],
     "quota": "每订阅月5,980积分",
     "quotaWindow": {
@@ -2976,10 +3006,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月），已按官方活动页核实。模型 id 为页面展示名的转写，以控制台为准；quotaWindow.month 单位为积分",
+    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月）。通用 Token Plan 四档共用同一模型库（官方文档 1823/130060）；新增 GLM-5.4、GLM-5.3-Flash、Kimi K3.1 Pro、Kimi K2.7 Code、MiniMax-M3.1-Flash、Auto；hy4-preview 将于 2026-12-07 下线。",
     "quotaUnit": "credits",
     "platformId": "tencent-cloud"
   },
@@ -2997,13 +3027,22 @@
       "note": "日常价"
     },
     "models": [
+      "Auto",
+      "hy4-flash",
+      "hy4",
       "hy4-preview",
-      "deepseek-v4.1-flash",
-      "deepseek-v4-pro",
-      "glm-5.3",
-      "kimi-k3",
+      "deepseek-v4.1-flash-1017",
+      "deepseek-v4-pro-0813",
+      "minimax-m3.1-flash",
       "minimax-m3",
-      "mimo-v2.6-flash"
+      "glm-5.4",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "kimi-k3.1-pro",
+      "kimi-k2.7-code",
+      "kimi-k3",
+      "mimo-v2.6-flash",
+      "glm-5.2"
     ],
     "quota": "每订阅月11,980积分",
     "quotaWindow": {
@@ -3015,10 +3054,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月），已按官方活动页核实。模型 id 为页面展示名的转写，以控制台为准；quotaWindow.month 单位为积分",
+    "notes": "支持 WorkBuddy/CodeBuddy、Claude Code 等。另有 Hy Token Plan 系列（体验/基础/进阶/专业 四档，28/78/238/468 元每月）。通用 Token Plan 四档共用同一模型库（官方文档 1823/130060）；新增 GLM-5.4、GLM-5.3-Flash、Kimi K3.1 Pro、Kimi K2.7 Code、MiniMax-M3.1-Flash、Auto；hy4-preview 将于 2026-12-07 下线。",
     "quotaUnit": "credits",
     "platformId": "tencent-cloud"
   },
@@ -3391,10 +3430,10 @@
     "multimodal": true,
     "buyUrl": "https://cn.aliyun.com/benefit/scene/tokenplan",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "仅在华北2（北京）地域提供。必须用专属 sk-sp- 开头的 Key。套餐及用量包耗尽即阻断，不自动转按量；可等待重置、升级或购买用量包。文档写明团队版不用数据训练模型，个人版没有同类声明。；2026-11-09 20:00（UTC+8）起四档额度上调、Pro 降价；存量 Pro 当前周期价格不变，下一周期生效（官方公告 https://www.aliyun.com/notice/118815）",
+    "notes": "仅在华北2（北京）地域提供。必须用专属 sk-sp- 开头的 Key。套餐及用量包耗尽即阻断，不自动转按量。2026-11-09 20:00（UTC+8）起四档额度上调、Pro 降价（公告 https://www.aliyun.com/notice/118815）。2026-12-03 复核：新用户价 19.5/39.5 价签仍在，但官方同页注明有效期至 2026-11-30 23:59:59（UTC+8）且无延期公告，保留原值待官方明确。",
     "platformId": "aliyun-bailian"
   },
   {
@@ -3426,10 +3465,10 @@
     "multimodal": true,
     "buyUrl": "https://cn.aliyun.com/benefit/scene/tokenplan",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "2026-11-09 20:00（UTC+8）起四档额度上调、Pro 降价；存量 Pro 当前周期价格不变，下一周期生效（官方公告 https://www.aliyun.com/notice/118815）",
+    "notes": "2026-11-09 20:00（UTC+8）起四档额度上调、Pro 降价；存量 Pro 当前周期价格不变，下一周期生效（官方公告 https://www.aliyun.com/notice/118815） 2026-12-03 复核：官方文档仍挂「新用户限时价」价签 19.5/39.5，但同页注明有效期至 2026 年 11 月 30 日 23:59:59（UTC+8），无延期或撤价公告；优惠已过期待官方明确，保留原金额与首期价，不按「已过期」推断下架或改价。",
     "platformId": "aliyun-bailian"
   },
   {
@@ -3461,7 +3500,7 @@
     "multimodal": true,
     "buyUrl": "https://cn.aliyun.com/benefit/scene/tokenplan",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "附赠 AgentStudio 免费额度；2026-11-09 20:00（UTC+8）起四档额度上调、Pro 降价；存量 Pro 当前周期价格不变，下一周期生效（官方公告 https://www.aliyun.com/notice/118815）",
@@ -3496,7 +3535,7 @@
     "multimodal": true,
     "buyUrl": "https://cn.aliyun.com/benefit/scene/tokenplan",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "文档里有这一档，但双11活动页没有展示它；2026-11-09 20:00（UTC+8）起四档额度上调、Pro 降价；存量 Pro 当前周期价格不变，下一周期生效（官方公告 https://www.aliyun.com/notice/118815）",
@@ -3531,10 +3570,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
     "sourceUrl": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
-    "verifiedAt": "2026-11-20",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "可选积分制或 Token 制。DeepSeek-V4.1-Flash、DeepSeek-V4-Pro-0813、GLM-5.3 在每天22:00到次日8:00按2折计费。",
+    "notes": "可选积分制或 Token 制。DeepSeek-V4.1-Flash、DeepSeek-V4-Pro-0813、GLM-5.3 在每天22:00到次日8:00按2折计费。 活动五：ERNIE-5.5-Flash-Preview 上新，日间8:00-22:00 5折、夜间22:00-次日8:00 2.5折，活动至 2026-12-07 23:59。",
     "platformId": "baidu-qianfan"
   },
   {
@@ -3566,10 +3605,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
     "sourceUrl": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
-    "verifiedAt": "2026-11-20",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "官方套餐定价表与老客续费表写 39 元、11,500 积分；另一官方活动页 token-plan-activity 仍写 40 元、6,600 积分。两页存在冲突，其更新状态未获确认。",
+    "notes": "官方套餐定价表与老客续费表写 39 元、11,500 积分；另一官方活动页 token-plan-activity 仍写 40 元、6,600 积分。两页存在冲突，其更新状态未获确认。 活动五：ERNIE-5.5-Flash-Preview 上新，日间8:00-22:00 5折、夜间22:00-次日8:00 2.5折，活动至 2026-12-07 23:59。",
     "platformId": "baidu-qianfan"
   },
   {
@@ -3601,10 +3640,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
     "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
-    "verifiedAt": "2026-11-20",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "首月加赠不可当作每月固定额度；套餐额度耗尽后需等待下个周期恢复，不会消耗其他资源包或账户余额。 官方双十二活动期2026-11-23 23:59至12-21 23:59；首购及首月加赠表活动期11-06至12-21，均仅适用积分制；原文未注明时区。",
+    "notes": "首月加赠不可当作每月固定额度；套餐额度耗尽后需等待下个周期恢复，不会消耗其他资源包或账户余额。 官方双十二活动期2026-11-23 23:59至12-21 23:59；首购及首月加赠表活动期11-06至12-21，均仅适用积分制；原文未注明时区。 活动五：ERNIE-5.5-Flash-Preview 上新，日间8:00-22:00 5折、夜间22:00-次日8:00 2.5折，活动至 2026-12-07 23:59。",
     "platformId": "baidu-qianfan"
   },
   {
@@ -3636,10 +3675,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
     "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
-    "verifiedAt": "2026-11-20",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "首月加赠不可当作每月固定额度；套餐额度耗尽后需等待下个周期恢复，不会消耗其他资源包或账户余额。 官方双十二活动期2026-11-23 23:59至12-21 23:59；首购及首月加赠表活动期11-06至12-21，均仅适用积分制；原文未注明时区。",
+    "notes": "首月加赠不可当作每月固定额度；套餐额度耗尽后需等待下个周期恢复，不会消耗其他资源包或账户余额。 官方双十二活动期2026-11-23 23:59至12-21 23:59；首购及首月加赠表活动期11-06至12-21，均仅适用积分制；原文未注明时区。 活动五：ERNIE-5.5-Flash-Preview 上新，日间8:00-22:00 5折、夜间22:00-次日8:00 2.5折，活动至 2026-12-07 23:59。",
     "platformId": "baidu-qianfan"
   },
   {
@@ -3671,10 +3710,10 @@
     "multimodal": null,
     "buyUrl": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
     "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
-    "verifiedAt": "2026-11-20",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
-    "notes": "首月加赠不可当作每月固定额度；套餐额度耗尽后需等待下个周期恢复，不会消耗其他资源包或账户余额。 官方双十二活动期2026-11-23 23:59至12-21 23:59；首购及首月加赠表活动期11-06至12-21，均仅适用积分制；原文未注明时区。",
+    "notes": "首月加赠不可当作每月固定额度；套餐额度耗尽后需等待下个周期恢复，不会消耗其他资源包或账户余额。 官方双十二活动期2026-11-23 23:59至12-21 23:59；首购及首月加赠表活动期11-06至12-21，均仅适用积分制；原文未注明时区。 活动五：ERNIE-5.5-Flash-Preview 上新，日间8:00-22:00 5折、夜间22:00-次日8:00 2.5折，活动至 2026-12-07 23:59。",
     "platformId": "baidu-qianfan"
   },
   {
@@ -4053,7 +4092,7 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "Hy Token Plan 新系列（官方 1823/130060 列出四个档位模型）。与通用 Token Plan 共用 API Key，按 Model ID 自动抵扣；每账号最多各持 1 个通用与 1 个 Hy 套餐，仅生成 1 个 API Key，不支持退款，严禁 API 调用。官方文档注明：Hy 系列可用模型暂不支持图片、视频等多模态能力；hy3-preview 调用自动路由至 hy3。",
@@ -4091,7 +4130,7 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "Hy Token Plan 新系列（官方 1823/130060 列出四个档位模型）。与通用 Token Plan 共用 API Key，按 Model ID 自动抵扣；每账号最多各持 1 个通用与 1 个 Hy 套餐，仅生成 1 个 API Key，不支持退款，严禁 API 调用。官方文档注明：Hy 系列可用模型暂不支持图片、视频等多模态能力；hy3-preview 调用自动路由至 hy3。",
@@ -4129,7 +4168,7 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "Hy Token Plan 新系列（官方 1823/130060 列出四个档位模型）。与通用 Token Plan 共用 API Key，按 Model ID 自动抵扣；每账号最多各持 1 个通用与 1 个 Hy 套餐，仅生成 1 个 API Key，不支持退款，严禁 API 调用。官方文档注明：Hy 系列可用模型暂不支持图片、视频等多模态能力；hy3-preview 调用自动路由至 hy3。",
@@ -4167,7 +4206,7 @@
     "multimodal": null,
     "buyUrl": "https://cloud.tencent.com/act/pro/tokenplan",
     "sourceUrl": "https://cloud.tencent.com/act/pro/tokenplan",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-03",
     "status": "active",
     "confidence": "high",
     "notes": "Hy Token Plan 新系列（官方 1823/130060 列出四个档位模型）。与通用 Token Plan 共用 API Key，按 Model ID 自动抵扣；每账号最多各持 1 个通用与 1 个 Hy 套餐，仅生成 1 个 API Key，不支持退款，严禁 API 调用。官方文档注明：Hy 系列可用模型暂不支持图片、视频等多模态能力；hy3-preview 调用自动路由至 hy3。",

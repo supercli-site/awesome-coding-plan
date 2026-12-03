@@ -51,10 +51,10 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **Kimi 会员 Max（含 Kimi Code）** | 月之暗面 Kimi | ¥699/月 | Kimi Code 额度每周刷新，高档位额度与并发更高；官方未公布具体数值 | kimi-k2.7-code、kimi-k3 | — | [直达](https://www.kimi.com/code) | [官方](https://www.kimi.com/resources/kimi-k2-7-code-pricing) |
 | **Kimi 会员 Ultra（含 Kimi Code）** | 月之暗面 Kimi | ¥1399/月 | Kimi Code 额度每周刷新，高档位额度与并发更高；官方未公布具体数值 | kimi-k2.7-code、kimi-k3 | — | [直达](https://www.kimi.com/code) | [官方](https://www.kimi.com/resources/kimi-k2-7-code-pricing) |
 | **DeepSeek API（仅按量）** | DeepSeek | 仅按量，无月费 | 无订阅套餐，按 token 计费 | deepseek-flash、deepseek-v4-pro | ✅ | [直达](https://platform.deepseek.com/) | [官方](https://api-docs.deepseek.com/zh-cn/quick_start/pricing) |
-| **通用 Token Plan 个人版 Lite（体验套餐）** | 腾讯云 | ¥39/月 | 每订阅月780积分 | hy4-preview、deepseek-v4.1-flash、deepseek-v4-pro、glm-5.3、kimi-k3、minimax-m3、mimo-v2.6-flash | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **通用 Token Plan 个人版 Standard（基础套餐）** | 腾讯云 | ¥99/月 | 每订阅月1,980积分 | hy4-preview、deepseek-v4.1-flash、deepseek-v4-pro、glm-5.3、kimi-k3、minimax-m3、mimo-v2.6-flash | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **通用 Token Plan 个人版 Pro（进阶套餐）** | 腾讯云 | ¥299/月 | 每订阅月5,980积分 | hy4-preview、deepseek-v4.1-flash、deepseek-v4-pro、glm-5.3、kimi-k3、minimax-m3、mimo-v2.6-flash | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **通用 Token Plan 个人版 Max（专业套餐）** | 腾讯云 | ¥599/月 | 每订阅月11,980积分 | hy4-preview、deepseek-v4.1-flash、deepseek-v4-pro、glm-5.3、kimi-k3、minimax-m3、mimo-v2.6-flash | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Lite（体验套餐）** | 腾讯云 | ¥39/月 | 每订阅月780积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Standard（基础套餐）** | 腾讯云 | ¥99/月 | 每订阅月1,980积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Pro（进阶套餐）** | 腾讯云 | ¥299/月 | 每订阅月5,980积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Max（专业套餐）** | 腾讯云 | ¥599/月 | 每订阅月11,980积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
 | **CodeBuddy 体验版** | 腾讯 CodeBuddy | ¥0/月 | 每月500积分 | — | — | [直达](https://www.codebuddy.cn/pricing) | [官方](https://www.codebuddy.cn/pricing) |
 | **CodeBuddy 标准版** | 腾讯 CodeBuddy | ¥99/月 | 每月4,000积分（基础+赠送） | — | — | [直达](https://www.codebuddy.cn/pricing) | [官方](https://www.codebuddy.cn/pricing) |
 | **CodeBuddy 高级版** | 腾讯 CodeBuddy | ¥199/月 | 每月9,000积分（基础+赠送） | — | — | [直达](https://www.codebuddy.cn/pricing) | [官方](https://www.codebuddy.cn/pricing) |
@@ -106,8 +106,8 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **ChatGPT Pro (Codex)** | OpenAI | $100/月 | Tiers at $100/$200/$500; no 5-hour limit currently; Ultrafast mode only on $500 | GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Luna、GPT-6 Astra | ✅ | [直达](https://chatgpt.com/pricing/) | [官方](https://learn.chatgpt.com/docs/pricing) |
 | **ChatGPT Business (Codex)** | OpenAI | $25/月 | Same per-5h estimates as Plus (Standard Business); extend with credits | GPT-6.1 Sol、GPT-6 Luna | ✅ | [直达](https://chatgpt.com/business/) | [官方](https://learn.chatgpt.com/docs/pricing) |
 | **Google AI Plus** | Google | $4.99/月 | 2x Free 用量额度；Google AI Plus 在 160+ 国家与地区可购 | Gemini 4 Hydrogen | ✅ | [直达](https://gemini.google/subscriptions/) | [官方](https://gemini.google/subscriptions/) |
-| **Google AI Pro** | Google | $19.99/月 | Jules 100 tasks/24h, 15 concurrent; Antigravity higher rate limits + AI credit pool; consumer Gemini CLI access ended 2026-06-18 | Gemini 4 Argon | ✅ | [直达](https://gemini.google/subscriptions/) | [官方](https://gemini.google/subscriptions/) |
-| **Google AI Ultra** | Google | $99.99/月 | $99.99 = 5x AI Pro; $199.99 = 20x AI Pro; Jules 300 tasks/24h, 60 concurrent; consumer Gemini CLI access ended 2026-06-18 | Gemini 4 Argon | ✅ | [直达](https://gemini.google/subscriptions/) | [官方](https://gemini.google/subscriptions/) |
+| **Google AI Pro** | Google | $19.99/月 | 用量上限为免费版的 4 倍；Google Antigravity 入门档 agent 模型限速；Jules 100 tasks/24h, 15 concurrent；consumer Gemini CLI access ended 2026-06-18 | Gemini 4 Neon、Gemini 4 Hydrogen | ✅ | [直达](https://gemini.google/subscriptions/) | [官方](https://gemini.google/subscriptions/) |
+| **Google AI Ultra** | Google | $99.99/月 | $99.99 = 5x AI Pro；$199.99 = 20x AI Pro；Jules 300 tasks/24h, 60 concurrent；consumer Gemini CLI access ended 2026-06-18 | Gemini 4 Carbon、Gemini 4 Neon、Gemini 4 Hydrogen | ✅ | [直达](https://gemini.google/subscriptions/) | [官方](https://gemini.google/subscriptions/) |
 | **Gemini CLI（旧个人免费登录档）** | Google | 已停售（历史价 $0） | 历史免费额度为 Google 账号每日 1,000 次；2026-06-18 起消费者登录停止服务，迁移至 Antigravity CLI | Gemini (Flash/Pro, per quota) | ✅ | — | [官方](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) |
 | **Antigravity Individual** | Google | $0 | Baseline agent quota refreshed weekly; 跨 App/CLI/IDE 扩展/Python SDK 使用，可并行后台 agent、子 agent、浏览器使用与定时任务 | Gemini 4 Hydrogen | ✅ | [直达](https://antigravity.google/pricing) | [官方](https://antigravity.google/pricing) |
 | **Jules (free)** | Google | $0 | 15 tasks per rolling 24h, 3 concurrent | Gemini | ✅ | [直达](https://jules.google) | [官方](https://jules.google/docs/usage-limits/) |
@@ -191,6 +191,7 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **hy4** | 腾讯混元 | ¥6 | ¥18 | ¥0.30 | 1M | [直达](https://console.cloud.tencent.com/tokenhub) | [官方](https://cloud.tencent.com/document/product/1823/130055) |
 | **hy4-preview** | 腾讯混元 | ¥6 | ¥18 | ¥0.30 | — | [直达](https://console.cloud.tencent.com/tokenhub) | [官方](https://cloud.tencent.com/document/product/1823/130055) |
 | **hy3** | 腾讯混元 | ¥1 | ¥4 | ¥0.25 | — | [直达](https://console.cloud.tencent.com/tokenhub) | [官方](https://cloud.tencent.com/document/product/1823/130055) |
+| **GLM-5.4** | 智谱 | ¥8 | ¥28 | ¥2 | 1M | [直达](https://bigmodel.cn/console) | [官方](https://docs.bigmodel.cn/cn/guide/start/pricing.md) |
 
 ### 海外厂商
 
@@ -223,6 +224,11 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **mistral-small-2603** | Mistral | $0.15 | $0.60 | — | 256K | [直达](https://console.mistral.ai/) | [官方](https://docs.mistral.ai/inference/pricing) |
 | **muse-wonder-1.0** | Meta | $4 | $20 | $0.20 | — | [直达](https://dev.meta.ai/) | [官方](https://dev.meta.ai/docs/pricing-rate-limits) |
 | **muse-spark-1.3** | Meta | $1.25 | $4.25 | $0.15 | — | [直达](https://dev.meta.ai/) | [官方](https://dev.meta.ai/docs/pricing-rate-limits) |
+| **gemini-4-carbon** | Google | $4 | $20 | $0.20 | 1M | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
+| **gemini-4-neon** | Google | $3 | $15 | $0.15 | 1M | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
+| **gemini-4-hydrogen** | Google | $1.50 | $7.50 | $0.07 | 1M | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
+| **GLM-5.4** | 智谱 Z.ai | $1.40 | $4.40 | $0.26 | — | [直达](https://z.ai/manage-apikey/apikey-list) | [官方](https://docs.z.ai/guides/overview/pricing) |
+| **kimi-k3** | Kimi/Moonshot | $3 | $15 | $0.30 | 1M | [直达](https://platform.kimi.ai/console) | [官方](https://platform.kimi.ai/docs/pricing/chat) |
 
 ---
 
@@ -325,8 +331,8 @@ pnpm check     # 校验数据门禁
 ## 数据说明
 
 - 排行快照共 137 个模型档位，采集于 2026-12-02
-- 套餐条目 118 条，API 价格条目 53 条
-- 最后一次核实：2026-12-02
+- 套餐条目 118 条，API 价格条目 59 条
+- 最后一次核实：2026-12-03
 
 ---
 

@@ -45,11 +45,11 @@
         "glm-5-3-flash"
       ],
       "priciest": [
+        "gemini-4-carbon",
         "meta-muse-wonder",
         "gemini-4-argon",
         "claude-opus-5-5",
-        "kimi-k3",
-        "gpt-5-3-codex"
+        "kimi-k3-global"
       ]
     },
     "models": {
@@ -3279,6 +3279,102 @@
       "offering": "first-party",
       "offeringLabel": "原厂直营",
       "platformUrl": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    {
+      "id": "gemini-4-carbon",
+      "vendor": "Google",
+      "model": "gemini-4-carbon",
+      "region": "global",
+      "originalCurrency": "USD",
+      "inputCny": 26.8316,
+      "outputCny": 134.158,
+      "cacheHitCny": 1.34158,
+      "blendedCny": 53.6632,
+      "confidence": "high",
+      "platformId": "google",
+      "offering": "first-party",
+      "offeringLabel": "原厂直营",
+      "platformUrl": "https://ai.google.dev/pricing"
+    },
+    {
+      "id": "gemini-4-neon",
+      "vendor": "Google",
+      "model": "gemini-4-neon",
+      "region": "global",
+      "originalCurrency": "USD",
+      "inputCny": 20.1237,
+      "outputCny": 100.6185,
+      "cacheHitCny": 1.006185,
+      "blendedCny": 40.2474,
+      "confidence": "high",
+      "platformId": "google",
+      "offering": "first-party",
+      "offeringLabel": "原厂直营",
+      "platformUrl": "https://ai.google.dev/pricing"
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "model": "gemini-4-hydrogen",
+      "region": "global",
+      "originalCurrency": "USD",
+      "inputCny": 10.06185,
+      "outputCny": 50.30925,
+      "cacheHitCny": 0.503093,
+      "blendedCny": 20.1237,
+      "confidence": "high",
+      "platformId": "google",
+      "offering": "first-party",
+      "offeringLabel": "原厂直营",
+      "platformUrl": "https://ai.google.dev/pricing"
+    },
+    {
+      "id": "zhipu-glm-5-4-cn",
+      "vendor": "智谱",
+      "model": "GLM-5.4",
+      "region": "cn",
+      "originalCurrency": "CNY",
+      "inputCny": 8,
+      "outputCny": 28,
+      "cacheHitCny": 2,
+      "blendedCny": 13,
+      "confidence": "high",
+      "platformId": "zhipu",
+      "offering": "first-party",
+      "offeringLabel": "原厂直营",
+      "platformUrl": "https://bigmodel.cn"
+    },
+    {
+      "id": "zai-glm-5-4-global",
+      "vendor": "智谱 Z.ai",
+      "model": "GLM-5.4",
+      "region": "global",
+      "originalCurrency": "USD",
+      "inputCny": 9.39106,
+      "outputCny": 29.51476,
+      "cacheHitCny": 1.744054,
+      "blendedCny": 14.421985,
+      "confidence": "high",
+      "platformId": "zai",
+      "offering": "first-party",
+      "offeringLabel": "原厂直营",
+      "platformUrl": "https://z.ai"
+    },
+    {
+      "id": "kimi-k3-global",
+      "vendor": "Kimi/Moonshot",
+      "model": "kimi-k3",
+      "region": "global",
+      "originalCurrency": "USD",
+      "inputCny": 20.1237,
+      "outputCny": 100.6185,
+      "cacheHitCny": 2.01237,
+      "blendedCny": 40.2474,
+      "confidence": "high",
+      "platformId": "moonshot",
+      "offering": "first-party",
+      "offeringLabel": "原厂直营",
+      "platformUrl": "https://platform.moonshot.cn"
     }
   ],
   "models": [
