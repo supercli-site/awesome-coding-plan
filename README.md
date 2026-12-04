@@ -138,8 +138,8 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **Kilo Code Free / Gateway** | Kilo Code | $0 | No subscription; BYOK or provider-rate gateway, no markup | BYOK、Free models via Auto Free | ✅ | [直达](https://kilo.ai/pricing) | [官方](https://kilo.ai/pricing) |
 | **Kilo Pass** | Kilo Code | $19/月 | Starter $19→up to $26.60 credits; Pro $49→$68.60; Expert $199→$278.60 (up to 50% bonus) | 500+ models | ✅ | [直达](https://kilo.ai/pricing) | [官方](https://kilo.ai/pricing) |
 | **Qoder Free** | Qoder | $0 | Limited user messages; 2-week Pro trial (300 credits) | Basic models | ✅ | [直达](https://qoder.com/pricing) | [官方](https://docs.qoder.com/account/pricing) |
-| **Qoder Lite** | Qoder | $10/月 | 1,000 credits/month | Curated models | ✅ | [直达](https://qoder.com/pricing) | [官方](https://docs.qoder.com/account/pricing) |
-| **Qoder Pro** | Qoder | $20/月 | 2,000 credits/month; packs $20/1,500 | Full lineup | ✅ | [直达](https://qoder.com/pricing) | [官方](https://docs.qoder.com/account/pricing) |
+| **Qoder Lite** | Qoder | $10/月 <sub>首期 $4.90</sub> | 1,000 credits/month | Curated models | ✅ | [直达](https://qoder.com/pricing) | [官方](https://docs.qoder.com/account/pricing) |
+| **Qoder Pro** | Qoder | $20/月 <sub>首期 $9.90</sub> | 2,000 credits/month; packs $20/1,500 | Full lineup | ✅ | [直达](https://qoder.com/pricing) | [官方](https://docs.qoder.com/account/pricing) |
 | **Qoder Pro+** | Qoder | $60/月 | 6,000 credits/month | Full lineup | ✅ | [直达](https://qoder.com/pricing) | [官方](https://docs.qoder.com/account/pricing) |
 | **Qoder Ultra** | Qoder | $200/月 | 20,000 credits/month | Full lineup | ✅ | [直达](https://qoder.com/pricing) | [官方](https://docs.qoder.com/account/pricing) |
 | **Trae Free (intl)** | ByteDance | $0 | Limited usage; 5,000 autocompletions/mo; 2 cloud tasks | Auto mode | ✅ | [直达](https://www.trae.ai/pricing) | [官方](https://www.trae.ai/pricing) |
@@ -332,7 +332,7 @@ pnpm check     # 校验数据门禁
 
 - 排行快照共 137 个模型档位，采集于 2026-12-04
 - 套餐条目 118 条，API 价格条目 59 条
-- 最后一次核实：2026-12-03
+- 最后一次核实：2026-12-04
 
 ---
 

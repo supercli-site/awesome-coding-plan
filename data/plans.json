@@ -1470,7 +1470,7 @@
     "multimodal": true,
     "buyUrl": "https://qoder.com/pricing",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-04",
     "status": "active",
     "confidence": "high",
     "notes": null,
@@ -1487,8 +1487,8 @@
       "amount": 10,
       "currency": "USD",
       "period": "month",
-      "firstPeriodAmount": null,
-      "note": null
+      "firstPeriodAmount": 4.9,
+      "note": "月付原价$10；首购活动首月$4.9，限从未成功付款新用户、限量先到先得、仅qoder.com个人版，结束时间待公告"
     },
     "models": [
       "Curated models"
@@ -1503,10 +1503,10 @@
     "multimodal": true,
     "buyUrl": "https://qoder.com/pricing",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-04",
     "status": "active",
     "confidence": "high",
-    "notes": "国际站个人月付，价格不含适用税费。基础积分当期有效、不结转；额外积分包$20/1,500积分，有效1个月。活动：首次成功付费赠1,000积分，续费/到期后重订赠500积分；历史退款仍视为已付费，不再享首订。赠额自发放起30自然日有效（UTC+8），活动结束不提前清零，活动2026-10-21起、结束待公告。详见 https://docs.qoder.com/events/newbogo",
+    "notes": "国际站个人月付不含税；积分当期有效不结转，积分包$20/1500有效1月。12-01 10:00 UTC+8起首购首月$4.9(原$10)含1000积分、续费赠500，限新用户限量先到先得、仅个人版；旧newbogo活动12-01 09:59 UTC+8已结束。首购 https://docs.qoder.com/events/december-first-purchase 续费 https://docs.qoder.com/events/december-renewal",
     "quotaUnit": "credits",
     "platformId": "qoder"
   },
@@ -1520,8 +1520,8 @@
       "amount": 20,
       "currency": "USD",
       "period": "month",
-      "firstPeriodAmount": null,
-      "note": null
+      "firstPeriodAmount": 9.9,
+      "note": "月付原价$20；首购活动首月$9.9，限从未成功付款新用户、限量先到先得、仅qoder.com个人版，结束时间待公告"
     },
     "models": [
       "Full lineup"
@@ -1536,10 +1536,10 @@
     "multimodal": true,
     "buyUrl": "https://qoder.com/pricing",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-04",
     "status": "active",
     "confidence": "high",
-    "notes": "国际站个人月付，价格不含适用税费。基础积分当期有效、不结转；额外积分包$20/1,500积分，有效1个月。活动：首次成功付费赠2,000积分，续费/到期后重订赠1,000积分，升级至本档赠1,000积分；历史退款仍视为已付费，不再享首订。赠额自发放起30自然日有效（UTC+8），活动结束不提前清零，活动2026-10-21起、结束待公告。详见 https://docs.qoder.com/events/newbogo",
+    "notes": "国际站个人月付不含税；积分当期有效不结转，积分包$20/1500有效1月。12-01 10:00 UTC+8起首购首月$9.9(原$20)含2000积分、续费赠1000、升级赠1000，限新用户限量、仅个人版；旧newbogo已12-01 09:59 UTC+8结束。首购 https://docs.qoder.com/events/december-first-purchase 续费 https://docs.qoder.com/events/december-renewal",
     "quotaUnit": "credits",
     "platformId": "qoder"
   },
@@ -1569,10 +1569,10 @@
     "multimodal": true,
     "buyUrl": "https://qoder.com/pricing",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-04",
     "status": "active",
     "confidence": "high",
-    "notes": "国际站个人月付，价格不含适用税费。基础积分当期有效、不结转；额外积分包$20/1,500积分，有效1个月。活动：首次成功付费赠6,000积分，续费/到期后重订赠2,000积分，升级至本档赠2,000积分；历史退款仍视为已付费，不再享首订。赠额自发放起30自然日有效（UTC+8），活动结束不提前清零，活动2026-10-21起、结束待公告。详见 https://docs.qoder.com/events/newbogo",
+    "notes": "国际站个人月付不含税；积分当期有效不结转，积分包$20/1500有效1月。12-01 10:00 UTC+8起首购首月积分翻倍(6000+6000，无降价)、续费赠2000、升级赠2000，限新用户、仅个人版；旧newbogo已12-01 09:59 UTC+8结束。首购 https://docs.qoder.com/events/december-first-purchase 续费 https://docs.qoder.com/events/december-renewal",
     "quotaUnit": "credits",
     "platformId": "qoder"
   },
@@ -1602,10 +1602,10 @@
     "multimodal": true,
     "buyUrl": "https://qoder.com/pricing",
     "sourceUrl": "https://docs.qoder.com/account/pricing",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-04",
     "status": "active",
     "confidence": "high",
-    "notes": "国际站个人月付，价格不含适用税费。基础积分当期有效、不结转；额外积分包$20/1,500积分，有效1个月。活动：首次成功付费赠0积分，续费/到期后重订赠3,000积分，升级至本档赠3,000积分；历史退款仍视为已付费，不再享首订。赠额自发放起30自然日有效（UTC+8），活动结束不提前清零，活动2026-10-21起、结束待公告。详见 https://docs.qoder.com/events/newbogo",
+    "notes": "国际站个人月付不含税；积分当期有效不结转，积分包$20/1500有效1月。12-01 10:00 UTC+8起首购活动Ultra不参与(官方Not eligible)，续费赠3000、升级赠3000；旧newbogo 12-01 09:59 UTC+8已结束。首购 https://docs.qoder.com/events/december-first-purchase 续费 https://docs.qoder.com/events/december-renewal",
     "quotaUnit": "credits",
     "platformId": "qoder"
   },
