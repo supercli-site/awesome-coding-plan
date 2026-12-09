@@ -234,7 +234,7 @@ AI 编程的账单分两种，混在一起看很容易选错：
 
 ## 四、性价比排行
 
-数据来自 [ModelGo](https://modelgo.ai/models/rankings/agent) 的公开 Agent 排行榜（快照日期 2026-12-08）：
+数据来自 [ModelGo](https://modelgo.ai/models/rankings/agent) 的公开 Agent 排行榜（快照日期 2026-12-09）：
 
 - **Agentic Index** — Artificial Analysis 的 Agent 能力综合评分
 - **单任务成本** — 跑完一个 Agent 任务的平均美元成本
@@ -242,31 +242,31 @@ AI 编程的账单分两种，混在一起看很容易选错：
 
 | # | 模型 | 厂商 | Agentic Index | 单任务成本 | 输出 TPS | 权重 | API 单价（入/出, $/1M） |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 57.9 | $12.99 | 85 | 闭源 | $10 / $50 |
-| 2 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 57.2 | $10.85 | 82 | 闭源 | $10 / $50 |
-| 3 | Claude Opus 5 (Max) | Anthropic | 56.5 | $11.82 | 77 | 闭源 | $5 / $25 |
+| 1 | Claude Fable 5.1 (Max, Default Fallback) | Anthropic | 57.9 | $12.99 | 86 | 闭源 | $10 / $50 |
+| 2 | Claude Fable 5.1 (Xhigh, Default Fallback) | Anthropic | 57.2 | $10.85 | 83 | 闭源 | $10 / $50 |
+| 3 | Claude Opus 5 (Max) | Anthropic | 56.5 | $11.82 | 78 | 闭源 | $5 / $25 |
 | 4 | Qwen3.8 Max (0902) | Alibaba | 56 | $10.03 | 60 | 闭源 | $2 / $6 |
-| 5 | Claude Opus 5 (Xhigh) | Anthropic | 55.6 | — | 76 | 闭源 | $5 / $25 |
-| 6 | Muse Spark 1.3 (Max) | Meta | 55.5 | $2.39 | 109 | 闭源 | $1.25 / $4.25 |
-| 7 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 97 | 开源 | $0.15 / $0.47 |
-| 8 | Claude Fable 5.1 (High, Default Fallback) | Anthropic | 53.1 | $7.54 | 82 | 闭源 | $10 / $50 |
-| 9 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 83 | 开源 | $1.40 / $4.40 |
-| 10 | Grok 4.6 (High) | SpaceXAI | 53 | — | 74 | 闭源 | $2 / $6 |
+| 5 | Claude Opus 5 (Xhigh) | Anthropic | 55.6 | — | 77 | 闭源 | $5 / $25 |
+| 6 | Muse Spark 1.3 (Max) | Meta | 55.5 | $2.39 | 108 | 闭源 | $1.25 / $4.25 |
+| 7 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 96 | 开源 | $0.15 / $0.47 |
+| 8 | Claude Fable 5.1 (High, Default Fallback) | Anthropic | 53.1 | $7.54 | 83 | 闭源 | $10 / $50 |
+| 9 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 82 | 开源 | $1.40 / $4.40 |
+| 10 | Grok 4.6 (High) | SpaceXAI | 53 | — | 80 | 闭源 | $2 / $6 |
 
 ### 开源权重模型（可自部署 / 私有化）
 
 | # | 模型 | 厂商 | Agentic Index | 单任务成本 | 输出 TPS | 权重 | API 单价（入/出, $/1M） |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 97 | 开源 | $0.15 / $0.47 |
-| 2 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 83 | 开源 | $1.40 / $4.40 |
-| 3 | GLM-5.3-Flash (Max) | Z AI | 50.9 | $0.58 | 57 | 开源 | $0.15 / $0.50 |
-| 4 | Qwen3.8 2.4T A95B | Alibaba | 50.1 | — | 42 | 开源 | $2 / $6 |
+| 1 | Qwen3.8-Flash-Next | Alibaba | 53.6 | $0.57 | 96 | 开源 | $0.15 / $0.47 |
+| 2 | GLM-5.3 (Max) | Z AI | 53.1 | $5.01 | 82 | 开源 | $1.40 / $4.40 |
+| 3 | GLM-5.3-Flash (Max) | Z AI | 50.9 | $0.58 | 58 | 开源 | $0.15 / $0.50 |
+| 4 | Qwen3.8 2.4T A95B | Alibaba | 50.1 | — | 43 | 开源 | $2 / $6 |
 | 5 | Kimi K3 (Max) | Kimi | 50 | — | 38 | 开源 | $3 / $15 |
-| 6 | Qwen3.8 27B (Xhigh) | Alibaba | 45.8 | $3.53 | 66 | 开源 | $0.50 / $3 |
-| 7 | Qwen3.8 27B (Medium) | Alibaba | 44.4 | $2.51 | 73 | 开源 | $0.50 / $3 |
-| 8 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 41.3 | $1.77 | 91 | 开源 | $1.32 / $3.96 |
-| 9 | DeepSeek V4 Flash 0731 (Max) | DeepSeek | 41 | — | 135 | 开源 | $0.14 / $0.28 |
-| 10 | Qwen3.8 27B (Low) | Alibaba | 38.9 | $1.91 | 79 | 开源 | $0.50 / $3 |
+| 6 | Qwen3.8 27B (Xhigh) | Alibaba | 45.8 | $3.53 | 63 | 开源 | $0.50 / $3 |
+| 7 | Qwen3.8 27B (Medium) | Alibaba | 44.4 | $2.51 | 71 | 开源 | $0.50 / $3 |
+| 8 | DeepSeek V4 Pro 0813 (Max) | DeepSeek | 41.3 | $1.77 | 94 | 开源 | $1.32 / $3.96 |
+| 9 | DeepSeek V4 Flash 0731 (Max) | DeepSeek | 41 | — | 153 | 开源 | $0.14 / $0.28 |
+| 10 | Qwen3.8 27B (Low) | Alibaba | 38.9 | $1.91 | 83 | 开源 | $0.50 / $3 |
 
 ### 性价比（Agentic Index ≥ 40 的模型里，按「分数 ÷ 单任务成本」排序）
 
@@ -320,7 +320,7 @@ pnpm check     # 校验数据门禁
 
 ## 数据说明
 
-- 排行快照共 137 个模型档位，采集于 2026-12-08
+- 排行快照共 137 个模型档位，采集于 2026-12-09
 - 套餐条目 118 条，API 价格条目 59 条
 - 最后一次核实：2026-12-04
 
