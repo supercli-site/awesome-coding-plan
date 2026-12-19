@@ -3695,8 +3695,8 @@
       "agenticIndex": 22.5,
       "costPerTaskCny": 9.0531,
       "valuePerYuan": 2.5,
-      "inputCny": 6.706,
-      "outputCny": 27.1593
+      "inputCny": 8.0472,
+      "outputCny": 33.53
     },
     {
       "model": "Qwen3.8 27B (Non-reasoning)",
