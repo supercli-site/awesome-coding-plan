@@ -51,10 +51,10 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **Kimi 会员 Max（含 Kimi Code）** | 月之暗面 Kimi | ¥699/月 | Kimi Code 额度每周刷新，高档位额度与并发更高；官方未公布具体数值 | kimi-k2.7-code、kimi-k3 | — | [直达](https://www.kimi.com/code) | [官方](https://www.kimi.com/resources/kimi-k2-7-code-pricing) |
 | **Kimi 会员 Ultra（含 Kimi Code）** | 月之暗面 Kimi | ¥1399/月 | Kimi Code 额度每周刷新，高档位额度与并发更高；官方未公布具体数值 | kimi-k2.7-code、kimi-k3 | — | [直达](https://www.kimi.com/code) | [官方](https://www.kimi.com/resources/kimi-k2-7-code-pricing) |
 | **DeepSeek API（仅按量）** | DeepSeek | 仅按量，无月费 | 无订阅套餐，按 token 计费 | deepseek-flash、deepseek-v4-pro | ✅ | [直达](https://platform.deepseek.com/) | [官方](https://api-docs.deepseek.com/zh-cn/quick_start/pricing) |
-| **通用 Token Plan 个人版 Lite（体验套餐）** | 腾讯云 | ¥39/月 | 每订阅月780积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **通用 Token Plan 个人版 Standard（基础套餐）** | 腾讯云 | ¥99/月 | 每订阅月1,980积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **通用 Token Plan 个人版 Pro（进阶套餐）** | 腾讯云 | ¥299/月 | 每订阅月5,980积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **通用 Token Plan 个人版 Max（专业套餐）** | 腾讯云 | ¥599/月 | 每订阅月11,980积分 | Auto、hy4-flash、hy4、hy4-preview、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、kimi-k3.1-pro、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、glm-5.2 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Lite（体验套餐）** | 腾讯云 | ¥39/月 | 每订阅月780积分 | Auto、deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、deepseek/deepseek-flash、hy4-flash、hy4、minimax-m4-highspeed、minimax-m4、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、glm-5.2、kimi-k3.1-pro、kimi-k2.8-preview、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、step-5、deepseek/deepseek-v4-pro-0813 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Standard（基础套餐）** | 腾讯云 | ¥99/月 | 每订阅月1,980积分 | Auto、deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、deepseek/deepseek-flash、hy4-flash、hy4、minimax-m4-highspeed、minimax-m4、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、glm-5.2、kimi-k3.1-pro、kimi-k2.8-preview、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、step-5、deepseek/deepseek-v4-pro-0813 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Pro（进阶套餐）** | 腾讯云 | ¥299/月 | 每订阅月5,980积分 | Auto、deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、deepseek/deepseek-flash、hy4-flash、hy4、minimax-m4-highspeed、minimax-m4、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、glm-5.2、kimi-k3.1-pro、kimi-k2.8-preview、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、step-5、deepseek/deepseek-v4-pro-0813 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **通用 Token Plan 个人版 Max（专业套餐）** | 腾讯云 | ¥599/月 | 每订阅月11,980积分 | Auto、deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813、deepseek/deepseek-flash、hy4-flash、hy4、minimax-m4-highspeed、minimax-m4、minimax-m3.1-flash、minimax-m3、glm-5.4、glm-5.3、glm-5.3-flash、glm-5.2、kimi-k3.1-pro、kimi-k2.8-preview、kimi-k2.7-code、kimi-k3、mimo-v2.6-flash、step-5、deepseek/deepseek-v4-pro-0813 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
 | **CodeBuddy 体验版** | 腾讯 CodeBuddy | ¥0/月 | 每月500积分 | — | — | [直达](https://www.codebuddy.cn/pricing) | [官方](https://www.codebuddy.cn/pricing) |
 | **CodeBuddy 标准版** | 腾讯 CodeBuddy | ¥99/月 | 每月4,000积分（基础+赠送） | — | — | [直达](https://www.codebuddy.cn/pricing) | [官方](https://www.codebuddy.cn/pricing) |
 | **CodeBuddy 高级版** | 腾讯 CodeBuddy | ¥199/月 | 每月9,000积分（基础+赠送） | — | — | [直达](https://www.codebuddy.cn/pricing) | [官方](https://www.codebuddy.cn/pricing) |
@@ -85,10 +85,10 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **文心快码 个人标准版 Free** | 百度 文心快码 | ¥0 | 首次注册赠送5,000积分（一次性） | — | — | [直达](https://comate.baidu.com/zh/pricing) | [官方](https://comate.baidu.com/zh/pricing) |
 | **文心快码 个人专业版 Pro** | 百度 文心快码 | ¥59/月 | 每月25,000积分；无模型额度时自动切换免费 Auto-Free 模式（150k tokens/h） | — | — | [直达](https://comate.baidu.com/zh/pricing) | [官方](https://comate.baidu.com/zh/pricing) |
 | **文心快码 个人旗舰版 Max** | 百度 文心快码 | ¥199/月 | 每月100,000积分；Auto-Free 模式 500k tokens/h，限时不限量至12月31日 | — | — | [直达](https://comate.baidu.com/zh/pricing/payment?type=vip&plan=flagship) | [官方](https://comate.baidu.com/zh/pricing) |
-| **Hy Token Plan 个人版 Lite（体验套餐）** | 腾讯云 | ¥28/月 | 每订阅月560积分 | hy4-flash、hy4、hy4-preview、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **Hy Token Plan 个人版 Standard（基础套餐）** | 腾讯云 | ¥78/月 | 每订阅月1560积分 | hy4-flash、hy4、hy4-preview、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **Hy Token Plan 个人版 Pro（进阶套餐）** | 腾讯云 | ¥238/月 | 每订阅月4760积分 | hy4-flash、hy4、hy4-preview、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
-| **Hy Token Plan 个人版 Max（专业套餐）** | 腾讯云 | ¥468/月 | 每订阅月9360积分 | hy4-flash、hy4、hy4-preview、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **Hy Token Plan 个人版 Lite（体验套餐）** | 腾讯云 | ¥28/月 | 每订阅月560积分 | hy4-flash、hy4、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **Hy Token Plan 个人版 Standard（基础套餐）** | 腾讯云 | ¥78/月 | 每订阅月1560积分 | hy4-flash、hy4、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **Hy Token Plan 个人版 Pro（进阶套餐）** | 腾讯云 | ¥238/月 | 每订阅月4760积分 | hy4-flash、hy4、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
+| **Hy Token Plan 个人版 Max（专业套餐）** | 腾讯云 | ¥468/月 | 每订阅月9360积分 | hy4-flash、hy4、hy3、hy3-preview、hy3-202608 | — | [直达](https://cloud.tencent.com/act/pro/tokenplan) | [官方](https://cloud.tencent.com/act/pro/tokenplan) |
 
 ---
 
@@ -214,7 +214,7 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **gpt-6.1-sol** | OpenAI | $2 | $10 | $0.10 | — | [直达](https://platform.openai.com/settings/organization/billing) | [官方](https://developers.openai.com/api/docs/pricing) |
 | **gpt-6.1-terra** | OpenAI | $1 | $5 | $0.05 | — | [直达](https://platform.openai.com/settings/organization/billing) | [官方](https://developers.openai.com/api/docs/pricing) |
 | **gpt-5.3-codex** | OpenAI | $1.75 | $14 | $0.17 | — | [直达](https://platform.openai.com/settings/organization/billing) | [官方](https://developers.openai.com/api/docs/pricing) |
-| **gemini-4-argon** | Google | $4 | $20 | $0.20 | 1M | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
+| **gemini-4-argon** | Google | $4 | $20 | $0.20 | 1M | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/deprecations) |
 | **gemini-3.8-flash** | Google | $0.75 | $3.75 | $0.07 | — | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
 | **gemini-3.5-flash-lite** | Google | $0.30 | $2.50 | $0.03 | — | [直达](https://aistudio.google.com/apikey) | [官方](https://ai.google.dev/gemini-api/docs/pricing) |
 | **grok-4.7** | xAI | $2 | $6 | $0.50 | 500K | [直达](https://console.x.ai) | [官方](https://docs.x.ai/developers/pricing) |
@@ -322,7 +322,7 @@ pnpm check     # 校验数据门禁
 
 - 排行快照共 137 个模型档位，采集于 2026-12-22
 - 套餐条目 118 条，API 价格条目 59 条
-- 最后一次核实：2026-12-04
+- 最后一次核实：2026-12-23
 
 ---
 
