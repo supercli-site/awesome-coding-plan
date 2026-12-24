@@ -390,7 +390,7 @@
     "context": null,
     "buyUrl": "https://mimo.mi.com",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -407,7 +407,7 @@
     "context": null,
     "buyUrl": "https://mimo.mi.com",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -424,7 +424,7 @@
     "context": null,
     "buyUrl": "https://mimo.mi.com",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -441,7 +441,7 @@
     "context": null,
     "buyUrl": "https://mimo.mi.com",
     "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -671,7 +671,7 @@
     "multimodal": true,
     "buyUrl": "https://platform.claude.com/settings/billing",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "notes": null,
     "platformId": "anthropic"
@@ -691,7 +691,7 @@
     "multimodal": true,
     "buyUrl": "https://platform.claude.com/settings/billing",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "notes": null,
     "platformId": "anthropic"
@@ -711,7 +711,7 @@
     "multimodal": true,
     "buyUrl": "https://platform.claude.com/settings/billing",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "notes": "上下文长度未在价格页确认",
     "platformId": "anthropic"
@@ -731,7 +731,7 @@
     "multimodal": null,
     "buyUrl": "https://platform.openai.com/settings/organization/billing",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "notes": null,
     "platformId": "openai"
@@ -751,7 +751,7 @@
     "multimodal": null,
     "buyUrl": "https://platform.openai.com/settings/organization/billing",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "notes": null,
     "platformId": "openai"
@@ -771,7 +771,7 @@
     "multimodal": null,
     "buyUrl": "https://platform.openai.com/settings/organization/billing",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
-    "verifiedAt": "2026-11-10",
+    "verifiedAt": "2026-12-24",
     "confidence": "high",
     "notes": "Codex 专用编程模型；官方标记 Deprecated，计划于 2027-04-01 关闭，建议迁移至 gpt-6-sol。详见 https://developers.openai.com/api/docs/deprecations 。",
     "platformId": "openai"
