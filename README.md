@@ -123,7 +123,7 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **Devin Free (ex-Windsurf)** | Cognition (Windsurf/Devin) | $0 | Light agent quota; unlimited Tab & inline edits | SWE-2 | ✅ | [直达](https://devin.ai/pricing) | [官方](https://devin.ai/pricing) |
 | **Devin Pro (ex-Windsurf)** | Cognition (Windsurf/Devin) | $20/月 | Daily+weekly refreshing quota; extra usage at API pricing | SWE-2、OpenAI、Claude、Gemini、SpaceXAI | ✅ | [直达](https://devin.ai/pricing) | [官方](https://devin.ai/pricing) |
 | **Devin Max (ex-Windsurf)** | Cognition (Windsurf/Devin) | $200/月 | Significantly higher quotas than Pro (no multiplier given) | SWE-2、Frontier models | ✅ | [直达](https://devin.ai/pricing) | [官方](https://devin.ai/pricing) |
-| **Kiro Free** | AWS | $0 | 50 credits/month | Claude Sonnet 4.5、Open-weight models | ✅ | [直达](https://kiro.dev/pricing/) | [官方](https://kiro.dev/pricing/) |
+| **Kiro Free** | AWS | $0 | 50 credits/month | Claude Sonnet 4.5、Claude Haiku 4.5、Open-weight models | ✅ | [直达](https://kiro.dev/pricing/) | [官方](https://kiro.dev/pricing/) |
 | **Kiro Pro** | AWS | $20/月 | 1,000 credits/month; add-on $0.04/credit | Premium models | ✅ | [直达](https://kiro.dev/pricing/) | [官方](https://kiro.dev/pricing/) |
 | **Kiro Pro+** | AWS | $40/月 | 2,000 credits/month | Premium models | ✅ | [直达](https://kiro.dev/pricing/) | [官方](https://kiro.dev/pricing/) |
 | **Kiro Pro Max** | AWS | $100/月 | 5,000 credits/month | Premium models | ✅ | [直达](https://kiro.dev/pricing/) | [官方](https://kiro.dev/pricing/) |
@@ -322,7 +322,7 @@ pnpm check     # 校验数据门禁
 
 - 排行快照共 137 个模型档位，采集于 2026-12-24
 - 套餐条目 118 条，API 价格条目 59 条
-- 最后一次核实：2026-12-24
+- 最后一次核实：2026-12-25
 
 ---
 
