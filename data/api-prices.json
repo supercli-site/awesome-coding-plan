@@ -9,11 +9,11 @@
     "output": 8,
     "cacheHit": 0.04,
     "tiering": "单位：人民币/百万 tokens。表列高峰价：未命中输入2、缓存命中0.04、输出8；空闲价：未命中输入1、缓存命中0.02、输出4。高峰为北京时间周一至周五09:00–12:00、14:00–18:00（中国法定节假日除外）；其余时段、周末及中国法定节假日全天均为空闲时段。",
-    "notes": "原厂按量，无月费套餐。deepseek-flash 实际版本为 DeepSeek-V4.1-Flash-1017，旧别名 deepseek-v4-flash 仍可调用，按现价计费。Search 与 Fetch API 均按成功请求计费，各 5元/1000次成功请求，不含在 token 单价里。自 2026-11-18 12:00（北京时间）起，调用模型时触发的服务端搜索与网页抓取工具调用本身不再收费。缓存命中价仅适用于实际命中的输入 token。",
+    "notes": "原厂按量，无月费套餐。deepseek-flash 实际版本为 DeepSeek-V4.1-Flash-1214，旧别名 deepseek-v4-flash 仍可调用，按现价计费。Search 与 Fetch API 均按成功请求计费，各 5元/1000次成功请求，不含在 token 单价里。自 2026-11-18 12:00（北京时间）起，调用模型时触发的服务端搜索与网页抓取工具调用本身不再收费。缓存命中价仅适用于实际命中的输入 token。",
     "context": "1M（最大输出384K）",
     "buyUrl": "https://platform.deepseek.com",
     "sourceUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "platformId": "deepseek"
   },
@@ -30,7 +30,7 @@
     "context": "1M（最大输出384K）",
     "buyUrl": "https://platform.deepseek.com",
     "sourceUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "platformId": "deepseek"
   },
@@ -44,11 +44,11 @@
     "output": 1.2,
     "cacheHit": 0.006,
     "tiering": "单位：美元/百万 tokens。表列高峰价：未命中输入0.30、缓存命中0.006、输出1.20；空闲价：未命中输入0.15、缓存命中0.003、输出0.60。高峰为UTC周一至周五01:00–04:00、06:00–10:00（中国法定节假日除外）；其余时段、周末及中国法定节假日全天为空闲时段。",
-    "notes": "原厂按量。使用 deepseek-flash，实际版本 DeepSeek-V4.1-Flash-1017，旧别名 deepseek-v4-flash 请求同样由现版Flash处理。Search 与 Fetch API 均按成功请求计费，各 0.75美元/1000次成功请求，不含在 token 单价里。自 2026-11-18 12:00（北京时间）起，调用模型时触发的服务端搜索与网页抓取工具调用本身不再收费。缓存命中价只适用于实际命中的输入 token。",
+    "notes": "原厂按量。使用 deepseek-flash，实际版本 DeepSeek-V4.1-Flash-1214，旧别名 deepseek-v4-flash 请求同样由现版Flash处理。Search 与 Fetch API 均按成功请求计费，各 0.75美元/1000次成功请求，不含在 token 单价里。自 2026-11-18 12:00（北京时间）起，调用模型时触发的服务端搜索与网页抓取工具调用本身不再收费。缓存命中价只适用于实际命中的输入 token。",
     "context": "1M",
     "buyUrl": "https://platform.deepseek.com",
     "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "platformId": "deepseek"
   },
@@ -65,7 +65,7 @@
     "context": "1M",
     "buyUrl": "https://platform.deepseek.com",
     "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "platformId": "deepseek"
   },
@@ -356,7 +356,7 @@
     "context": "1024K",
     "buyUrl": "https://console.volcengine.com/ark",
     "sourceUrl": "https://www.volcengine.com/docs/82379/1544106",
-    "verifiedAt": "2026-11-22",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "platformId": "volcengine-ark"
   },
@@ -375,7 +375,8 @@
     "sourceUrl": "https://www.volcengine.com/docs/82379/1544106",
     "verifiedAt": "2026-11-22",
     "confidence": "high",
-    "platformId": "volcengine-ark"
+    "platformId": "volcengine-ark",
+    "notes": "2026-12-26 查看官方价格页（12-24 更新）已无此模型；未找到下线公告，保留原价待复核。"
   },
   {
     "id": "mimo-v2-6-pro-cn",
@@ -571,7 +572,7 @@
     "multimodal": null,
     "buyUrl": "https://console.volcengine.com/ark",
     "sourceUrl": "https://www.volcengine.com/docs/82379/1544106",
-    "verifiedAt": "2026-11-22",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": null,
     "platformId": "volcengine-ark"
@@ -591,9 +592,9 @@
     "multimodal": null,
     "buyUrl": "https://console.cloud.tencent.com/tokenhub",
     "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
-    "notes": "官方文档（最近更新 2026-12-21 15:46:49）列目录价；Hy4 flash 五折至 2026-11-30 12:00 已期满，恢复目录价。",
+    "notes": "官方文档（最近更新 2026-12-24 21:08:00）列目录价，模型显示名已改为 Hy4.1 flash，调用参数仍为 hy4-flash。",
     "platformId": "tencent-hunyuan"
   },
   {
@@ -611,9 +612,9 @@
     "multimodal": true,
     "buyUrl": "https://console.cloud.tencent.com/tokenhub",
     "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
-    "notes": "Hy4 与 Hy4 preview 是官方价格表中独立的模型条目；上下文见 https://cloud.tencent.com/document/product/1823/130051。官方文档最近更新 2026-12-21 15:46:49。",
+    "notes": "Hy4 与 Hy4 preview 是官方价格表中独立的模型条目；上下文见 https://cloud.tencent.com/document/product/1823/130051。官方文档最近更新 2026-12-24 21:08:00。",
     "platformId": "tencent-hunyuan"
   },
   {
@@ -627,13 +628,13 @@
     "cacheHit": 0.3,
     "cacheWrite": null,
     "context": null,
-    "tiering": "TokenHub 广州地域目录价；官方“Hy4 限时折扣”：至2026-12-31 23:59:59（北京时间）Hy4 模型调用按目录价50%结算（约3/9/0.15），期满恢复目录价。官方另有“Hy4 flash”折扣（至11-30 12:00）；两条均只写模型名，未列 preview，preview 是否享受折扣官方未说明",
+    "tiering": "下线前的 TokenHub 广州地域目录价",
     "multimodal": null,
     "buyUrl": "https://console.cloud.tencent.com/tokenhub",
     "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055",
     "verifiedAt": "2026-12-03",
     "confidence": "high",
-    "notes": "模型页标注 2026-12-07 下线，日期已过；价格页 12-21 更新后仍列 6/18/0.3",
+    "notes": "已下线：官方原定 2026-12-07 下线，2026-12-24 更新后的价格页和模型页均已移除该模型。所列为下线前目录价，仅供参考，请改用 hy4。",
     "platformId": "tencent-hunyuan"
   },
   {
@@ -651,9 +652,9 @@
     "multimodal": null,
     "buyUrl": "https://console.cloud.tencent.com/tokenhub",
     "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
-    "notes": "官方文档最近更新 2026-12-21 15:46:49；广州地域目录价。",
+    "notes": "官方文档最近更新 2026-12-24 21:08:00；广州地域目录价。",
     "platformId": "tencent-hunyuan"
   },
   {
@@ -791,7 +792,7 @@
     "multimodal": true,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": "弃用已生效：2026-12-15 起存量项目请求自动路由至 gemini-4-carbon 并按 Carbon 费率计费，新项目不可调用，AI Studio 不可选；官方价格页已移除 Argon 行。",
     "platformId": "google"
@@ -807,11 +808,11 @@
     "cacheHit": 0.075,
     "cacheWrite": null,
     "context": null,
-    "tiering": "限时价至 2026-12-31；2027-01-01 起 1.50/7.50（缓存 0.15）；缓存存储 $0.50/百万token/小时",
+    "tiering": "限时价至 2026-12-31；2027-01-01 起 1.50/7.50（缓存 0.15）；缓存存储 $0.50/百万token/小时，2027-01-01 起 $1.00",
     "multimodal": true,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": null,
     "platformId": "google"
@@ -831,7 +832,7 @@
     "multimodal": true,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": null,
     "platformId": "google"
@@ -851,7 +852,7 @@
     "multimodal": null,
     "buyUrl": "https://console.x.ai",
     "sourceUrl": "https://docs.x.ai/developers/pricing",
-    "verifiedAt": "2026-11-15",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": null,
     "platformId": "xai"
@@ -873,7 +874,7 @@
     "sourceUrl": "https://docs.x.ai/developers/pricing",
     "verifiedAt": "2026-11-15",
     "confidence": "high",
-    "notes": "xAI 编程向模型",
+    "notes": "xAI 编程向模型。2026-12-26 查看官方价格页，展开隐藏模型后仍无此条目；未找到下线公告，保留原价待复核。",
     "platformId": "xai"
   },
   {
@@ -891,7 +892,7 @@
     "multimodal": null,
     "buyUrl": "https://console.x.ai",
     "sourceUrl": "https://docs.x.ai/developers/pricing",
-    "verifiedAt": "2026-11-15",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": null,
     "platformId": "xai"
@@ -911,7 +912,7 @@
     "multimodal": true,
     "buyUrl": "https://console.mistral.ai/",
     "sourceUrl": "https://docs.mistral.ai/inference/pricing",
-    "verifiedAt": "2026-11-17",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": "官方状态 Public Preview；Devstral 2 已于 2026-05-22 弃用",
     "platformId": "mistral"
@@ -931,7 +932,7 @@
     "multimodal": null,
     "buyUrl": "https://console.mistral.ai/",
     "sourceUrl": "https://docs.mistral.ai/inference/pricing",
-    "verifiedAt": "2026-11-17",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": null,
     "platformId": "mistral"
@@ -951,7 +952,7 @@
     "multimodal": null,
     "buyUrl": "https://dev.meta.ai/",
     "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits",
-    "verifiedAt": "2026-11-17",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": "Meta 官方 Model API 当前按量计费列表中没有 Llama，仅 Muse 系列；Llama 官方价格未核实",
     "platformId": "meta"
@@ -967,11 +968,11 @@
     "cacheHit": 0.15,
     "cacheWrite": null,
     "context": null,
-    "tiering": "Contributor 模式（允许内容用于训练）0.10/0.20、缓存 0.002",
+    "tiering": "仅标准模式，无长上下文加价。Contributor 模式已于 2026-12-16 从 Model API 移除，相关请求会失败",
     "multimodal": null,
     "buyUrl": "https://dev.meta.ai/",
     "sourceUrl": "https://dev.meta.ai/docs/pricing-rate-limits",
-    "verifiedAt": "2026-11-17",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": "同上：非 Llama",
     "platformId": "meta"
@@ -991,7 +992,7 @@
     "multimodal": null,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": "Gemini 4 旗舰推理模型；官方标注 Gemini 4 Argon 自 2026-12-15 起自动路由至本模型并按本费率结算。官方公告：2027-01-12 起 Gemini 4 全系缓存写入按所用服务层输入基价的 1.25 倍收费。",
     "platformId": "google"
@@ -1011,7 +1012,7 @@
     "multimodal": null,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": "Gemini 4 高速模型，1M 上下文；Batch/Flex 层输入1.5/输出7.5/缓存命中0.075。官方公告：2027-01-12 起 Gemini 4 全系缓存写入按所用服务层输入基价的 1.25 倍收费。",
     "platformId": "google"
@@ -1031,7 +1032,7 @@
     "multimodal": null,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-23",
+    "verifiedAt": "2026-12-26",
     "confidence": "high",
     "notes": "官方标注免费层 Free of charge；此处为付费层价。Antigravity 免费档当前唯一包含模型。官方公告：2027-01-12 起 Gemini 4 全系缓存写入按所用服务层输入基价的 1.25 倍收费。",
     "platformId": "google"
