@@ -149,11 +149,15 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **Trae Ultra (intl)** | ByteDance | $200/月 | $200 usage/mo (10x Pro); 20 cloud tasks; model early access | Auto + all models | ✅ | [直达](https://www.trae.ai/pricing) | [官方](https://www.trae.ai/pricing) |
 | **Ollama Pro** | Ollama | $20/月 | $60 cloud usage credits/month, resets monthly, no rollover | kimi-k3、glm-5.3、deepseek-v4-pro、minimax-m3 | ✅ | [直达](https://ollama.com/pricing) | [官方](https://ollama.com/pricing) |
 | **Ollama Max** | Ollama | $100/月 | $300 usage credits/month; 10 concurrent requests | kimi-k3、glm-5.3、deepseek-v4-pro | ✅ | [直达](https://ollama.com/pricing) | [官方](https://ollama.com/pricing) |
-| **OpenCode Go** | OpenCode | $10/月 | Per-model monthly dollar limits (e.g. GLM-5.3 $15, GLM-5.3-Flash $60) | GLM-5.3、Kimi K3、DeepSeek V4、MiniMax M3、Qwen3.8 | ✅ | [直达](https://opencode.ai/go) | [官方](https://opencode.ai/docs/go/) |
-| **OpenCode Go Plus** | OpenCode | $40/月 | Higher per-model limits than Go (exact values not extracted) | GLM-5.3、Kimi K3、DeepSeek V4 | ✅ | [直达](https://opencode.ai/go) | [官方](https://opencode.ai/docs/go/) |
-| **OpenCode Zen free models** | OpenCode | $0 | Limited-time free models; otherwise PAYG +4.6%+$0.31 per credit purchase | GLM-5.3-Flash Free、DeepSeek V4.1 Flash Free、Big Pickle | ✅ | [直达](https://opencode.ai/zen) | [官方](https://opencode.ai/docs/zen/) |
-| **Amp Hobby** | Amp | $0 | Pay-as-you-go hosted orbs; unlimited self-hosted; no Amp token fees | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
-| **Amp Individual (Megawatt)** | Amp | $20/月 | 45,000 orb minutes; tokens from your own ChatGPT/Claude subs or keys | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
+| **OpenCode Go** | OpenCode | $10/月 | Per-model monthly $ limits on one shared allowance (GLM-5.3 $200, GLM-5.3-Flash $60, Kimi K3 $15, DeepSeek V4.1 Flash $100); decision/embedding $10 | GLM-5.3、Kimi K3、DeepSeek V4、MiniMax M3、Qwen3.8 | ✅ | [直达](https://opencode.ai/go) | [官方](https://opencode.ai/docs/go/) |
+| **OpenCode Go Plus** | OpenCode | $40/月 | Higher per-model monthly $ limits (GLM-5.3 $400, GLM-5.3-Flash $180, Kimi K3 $60, DeepSeek V4.1 Flash $200); decision/embedding $40 | GLM-5.3、Kimi K3、DeepSeek V4 | ✅ | [直达](https://opencode.ai/go) | [官方](https://opencode.ai/docs/go/) |
+| **OpenCode Go Teams** | OpenCode | $20/月 | Every member gets their own limits, $5/month higher than Go on every model (GLM-5.3 $205, GLM-5.3-Flash $65, decision/embedding $15) | GLM-5.3、Kimi K3、DeepSeek V4、MiniMax M3、Qwen3.8 | ✅ | [直达](https://opencode.ai/go) | [官方](https://opencode.ai/docs/go/) |
+| **OpenCode Zen free models** | OpenCode | $0 | Limited-time free models; otherwise PAYG +4.6%+$0.31 per credit purchase | DeepSeek V4.1 Flash 1214 Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、Big Pickle、Muse Ember 1.1 Free、Tidepool Alpha Free、Iceman Free、Flint 1.1 Free、Hy4.1 flash Free、Jev 1.13 Free | ✅ | [直达](https://opencode.ai/zen) | [官方](https://opencode.ai/docs/zen/) |
+| **Amp Hobby** | Amp | $0 | Pay-as-you-go hosted orbs; Amp credits at list price; unlimited self-hosted orbs; no Amp fees on external subs/BYOK | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
+| **Amp Individual (Megawatt)** | Amp | $20/月 | 45,000 orb minutes/mo; $20/mo Amp credits included; external subs & BYOK with no Amp fees | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
+| **Amp Megawatt 50** | Amp | $50/月 | 112,500 orb minutes/mo; $50/mo Amp credits included; external subs & BYOK with no Amp fees | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
+| **Amp Megawatt 100** | Amp | $100/月 | 225,000 orb minutes/mo; $100/mo Amp credits included; external subs & BYOK with no Amp fees | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
+| **Amp Gigawatt** | Amp | $200/月 | 480,000 orb minutes/mo; $200/mo Amp credits included; external subs & BYOK with no Amp fees | BYOK / subscriptions | ✅ | [直达](https://ampcode.com/pricing) | [官方](https://ampcode.com/pricing) |
 | **OpenRouter free models** | OpenRouter | $0 | 20 req/min, 50 req/day; 1,000/day after buying ≥$10 credits | :free models | ✅ | [直达](https://openrouter.ai) | [官方](https://openrouter.ai/pricing) |
 
 ---
@@ -322,8 +326,8 @@ pnpm check     # 校验数据门禁
 ## 数据说明
 
 - 排行快照共 137 个模型档位，采集于 2026-12-26
-- 套餐条目 119 条，API 价格条目 59 条
-- 最后一次核实：2026-12-26
+- 套餐条目 123 条，API 价格条目 59 条
+- 最后一次核实：2026-12-27
 
 ---
 
