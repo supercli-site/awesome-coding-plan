@@ -82,7 +82,7 @@
     "context": "1M",
     "buyUrl": "https://bigmodel.cn/console",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "zhipu"
   },
@@ -99,7 +99,7 @@
     "context": "1M",
     "buyUrl": "https://bigmodel.cn/console",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "zhipu"
   },
@@ -116,7 +116,7 @@
     "context": null,
     "buyUrl": "https://z.ai/manage-apikey/apikey-list",
     "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "zai"
   },
@@ -133,7 +133,7 @@
     "context": null,
     "buyUrl": "https://z.ai/manage-apikey/apikey-list",
     "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "zai"
   },
@@ -150,7 +150,7 @@
     "context": "1,048,576",
     "buyUrl": "https://platform.kimi.com/console",
     "sourceUrl": "https://platform.kimi.com/docs/pricing/chat",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "moonshot"
   },
@@ -163,11 +163,11 @@
     "input": 6.5,
     "output": 27,
     "cacheHit": 1.3,
-    "tiering": "highspeed 版 ¥13/¥54/¥2.60；海外页提示 K2 系列 2026-10-31 起停止提供（原文截断，需核实是否仍在售）",
+    "tiering": "highspeed 版 ¥13/¥54/¥2.60；K2 系列 2026-10-31 起停止向新注册用户开放，已注册用户不受影响，官方计划 2026 年 12 月底下线所有 K2 系列模型（官方价格页原文，2026-12-28 核）",
     "context": "262,144",
     "buyUrl": "https://platform.kimi.com/console",
     "sourceUrl": "https://platform.kimi.com/docs/pricing/chat",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "medium",
     "platformId": "moonshot",
     "notes": "K2 系列自 2026-10-31 起停止向新注册用户开放，已注册用户不受影响；官方计划 2026 年 12 月底下线所有 K2 系列模型（官方原文两语种一致）。"
@@ -185,7 +185,7 @@
     "context": "1,048,576",
     "buyUrl": "https://platform.kimi.ai/console",
     "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "moonshot"
   },
@@ -198,11 +198,11 @@
     "input": 0.95,
     "output": 4,
     "cacheHit": 0.19,
-    "tiering": "highspeed $1.90/$8.00/$0.38；同上 K2 下线提示待核实",
+    "tiering": "highspeed $1.90/$8.00/$0.38；K2 系列 2026-10-31 起停止向新注册用户开放，已注册用户不受影响，官方计划 2026 年 12 月底下线所有 K2 系列模型（官方价格页原文，2026-12-28 核）",
     "context": "262,144",
     "buyUrl": "https://platform.kimi.ai/console",
     "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "medium",
     "platformId": "moonshot",
     "notes": "K2 系列自 2026-10-31 起停止向新注册用户开放，已注册用户不受影响；官方计划 2026 年 12 月底下线所有 K2 系列模型（官方原文两语种一致）。"
@@ -220,7 +220,7 @@
     "context": null,
     "buyUrl": "https://platform.minimaxi.com/user-center/payment/balance",
     "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "minimax"
   },
@@ -237,7 +237,7 @@
     "context": null,
     "buyUrl": "https://platform.minimaxi.com/user-center/payment/balance",
     "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "minimax"
   },
@@ -254,7 +254,7 @@
     "context": null,
     "buyUrl": "https://platform.minimax.io/user-center/payment/balance",
     "sourceUrl": "https://platform.minimax.io/docs/pricing/overview",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "minimax"
   },
@@ -271,7 +271,7 @@
     "context": null,
     "buyUrl": "https://platform.minimax.io/user-center/payment/balance",
     "sourceUrl": "https://platform.minimax.io/docs/pricing/overview",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "minimax"
   },
@@ -288,7 +288,7 @@
     "context": "1M",
     "buyUrl": "https://bailian.console.aliyun.com",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "aliyun-bailian"
   },
@@ -305,7 +305,7 @@
     "context": "1M",
     "buyUrl": "https://bailian.console.aliyun.com",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "aliyun-bailian"
   },
@@ -322,7 +322,7 @@
     "context": "1M",
     "buyUrl": "https://bailian.console.aliyun.com",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "aliyun-bailian"
   },
@@ -339,7 +339,7 @@
     "context": "1M",
     "buyUrl": "https://modelstudio.console.alibabacloud.com",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "medium",
     "platformId": "aliyun-bailian"
   },
@@ -459,7 +459,7 @@
     "context": "128K（按计费档推断）",
     "buyUrl": "https://console.bce.baidu.com/qianfan",
     "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "platformId": "baidu-qianfan"
   },
@@ -512,7 +512,7 @@
     "multimodal": true,
     "buyUrl": "https://bigmodel.cn/usercenter/proj-mgmt/apikeys",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "notes": null,
     "platformId": "zhipu"
@@ -532,7 +532,7 @@
     "multimodal": null,
     "buyUrl": "https://platform.moonshot.cn/console/api-keys",
     "sourceUrl": "https://platform.kimi.com/docs/pricing/chat",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "notes": null,
     "platformId": "moonshot"
@@ -552,7 +552,7 @@
     "multimodal": false,
     "buyUrl": "https://bailian.console.aliyun.com/",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "notes": "当前页面未见更新代际的 coder 型号",
     "platformId": "aliyun-bailian"
@@ -1052,7 +1052,7 @@
     "multimodal": true,
     "buyUrl": "https://bigmodel.cn/console",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "notes": "官方最新模型表首行；与 GLM-5.3 同价，支持图片、视频、文件、文本输入。",
     "platformId": "zhipu"
@@ -1072,7 +1072,7 @@
     "multimodal": null,
     "buyUrl": "https://z.ai/manage-apikey/apikey-list",
     "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "notes": "国际站最新模型；与 GLM-5.3 同价。",
     "platformId": "zai"
@@ -1092,7 +1092,7 @@
     "multimodal": null,
     "buyUrl": "https://platform.kimi.ai/console",
     "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "confidence": "high",
     "notes": "国际站 K3：输入 $3.00/MTok、输出 $15.00/MTok、缓存命中 $0.30/MTok。",
     "platformId": "moonshot"
