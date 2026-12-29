@@ -390,8 +390,8 @@
     "tiering": "缓存写入限时免费；Batch 半价；ultraspeed 版 30/60",
     "context": null,
     "buyUrl": "https://mimo.mi.com",
-    "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go.md",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -407,8 +407,8 @@
     "tiering": "Batch 半价",
     "context": null,
     "buyUrl": "https://mimo.mi.com",
-    "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go.md",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -424,8 +424,8 @@
     "tiering": "Batch 半价；ultraspeed $4.35/$8.7",
     "context": null,
     "buyUrl": "https://mimo.mi.com",
-    "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go.md",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -441,8 +441,8 @@
     "tiering": "Batch 半价",
     "context": null,
     "buyUrl": "https://mimo.mi.com",
-    "sourceUrl": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
-    "verifiedAt": "2026-12-24",
+    "sourceUrl": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go.md",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "platformId": "xiaomi"
   },
@@ -672,7 +672,7 @@
     "multimodal": true,
     "buyUrl": "https://platform.claude.com/settings/billing",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "notes": null,
     "platformId": "anthropic"
@@ -692,7 +692,7 @@
     "multimodal": true,
     "buyUrl": "https://platform.claude.com/settings/billing",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "notes": null,
     "platformId": "anthropic"
@@ -712,7 +712,7 @@
     "multimodal": true,
     "buyUrl": "https://platform.claude.com/settings/billing",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "notes": "上下文长度未在价格页确认",
     "platformId": "anthropic"
@@ -734,7 +734,7 @@
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
     "verifiedAt": "2026-12-24",
     "confidence": "high",
-    "notes": null,
+    "notes": "2026-12-29 核查：官方价格页标准/批量档均已不再列出 gpt-6.1-sol，现行 Sol 为 gpt-6.2-sol（短上下文 $2/$10、缓存 $0.10、缓存写入 30m $2.50 / 12h $5，与本条同价）；未找到下线公告，金额与编号保留原值待人工复核。",
     "platformId": "openai"
   },
   {
@@ -752,7 +752,7 @@
     "multimodal": null,
     "buyUrl": "https://platform.openai.com/settings/organization/billing",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
-    "verifiedAt": "2026-12-24",
+    "verifiedAt": "2026-12-29",
     "confidence": "high",
     "notes": null,
     "platformId": "openai"
@@ -774,7 +774,7 @@
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
     "verifiedAt": "2026-12-24",
     "confidence": "high",
-    "notes": "Codex 专用编程模型；官方标记 Deprecated，计划于 2027-04-01 关闭，建议迁移至 gpt-6-sol。详见 https://developers.openai.com/api/docs/deprecations 。",
+    "notes": "Codex 专用编程模型；官方弃用表标记 Deprecated（2026-10-01 公告），替代型号 gpt-6.2-sol，计划于 2027-04-01 关闭。详见 https://developers.openai.com/api/docs/deprecations 。2026-12-29 核查：官方价格页已不再列出该型号，金额保留原值待人工复核。",
     "platformId": "openai"
   },
   {

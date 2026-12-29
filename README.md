@@ -183,8 +183,8 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **qwen3.8-flash** | 阿里云百炼 | ¥0.80 | ¥2.70 | — | 1M | [直达](https://bailian.console.aliyun.com) | [官方](https://help.aliyun.com/zh/model-studio/model-pricing) |
 | **doubao-seed-2.1-pro** | 火山方舟 | ¥6 | ¥30 | ¥1.20 | 1024K | [直达](https://console.volcengine.com/ark) | [官方](https://www.volcengine.com/docs/82379/1544106) |
 | **doubao-seed-2.0-code** | 火山方舟 | ¥3.20 | ¥16 | ¥0.64 | 256K | [直达](https://console.volcengine.com/ark) | [官方](https://www.volcengine.com/docs/82379/1544106) |
-| **mimo-v2.6-pro** | 小米 MiMo | ¥3 | ¥6 | ¥0.03 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/static/docs/price/pay-as-you-go.md) |
-| **mimo-v2.6-flash** | 小米 MiMo | ¥1 | ¥2 | ¥0.02 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/static/docs/price/pay-as-you-go.md) |
+| **mimo-v2.6-pro** | 小米 MiMo | ¥3 | ¥6 | ¥0.03 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go.md) |
+| **mimo-v2.6-flash** | 小米 MiMo | ¥1 | ¥2 | ¥0.02 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go.md) |
 | **ERNIE-5.1** | 百度千帆 | ¥4 | ¥18 | — | 128K（按计费档推断） | [直达](https://console.bce.baidu.com/qianfan) | [官方](https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya) |
 | **step-5-preview** | 阶跃星辰 | ¥7 | ¥20 | ¥0.70 | — | [直达](https://platform.stepfun.com) | [官方](https://platform.stepfun.com/docs/zh/guides/pricing/details) |
 | **step-3.7-flash** | 阶跃星辰 | ¥1.35 | ¥8.10 | ¥0.27 | — | [直达](https://platform.stepfun.com) | [官方](https://platform.stepfun.com/docs/zh/guides/pricing/details) |
@@ -211,8 +211,8 @@ AI 编程的账单分两种，混在一起看很容易选错：
 | **MiniMax-M3** | MiniMax | $0.30 | $1.20 | $0.06 | — | [直达](https://platform.minimax.io/user-center/payment/balance) | [官方](https://platform.minimax.io/docs/pricing/overview) |
 | **MiniMax-M3.1-Flash** | MiniMax | $0.15 | $0.60 | $0.01 | — | [直达](https://platform.minimax.io/user-center/payment/balance) | [官方](https://platform.minimax.io/docs/pricing/overview) |
 | **qwen3.8-max** | 阿里云百炼（国际/新加坡） | ¥14.99 | ¥44.97 | — | 1M | [直达](https://modelstudio.console.alibabacloud.com) | [官方](https://help.aliyun.com/zh/model-studio/model-pricing) |
-| **mimo-v2.6-pro** | 小米 MiMo | $0.43 | $0.87 | $0.00 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/static/docs/price/pay-as-you-go.md) |
-| **mimo-v2.6-flash** | 小米 MiMo | $0.14 | $0.28 | $0.00 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/static/docs/price/pay-as-you-go.md) |
+| **mimo-v2.6-pro** | 小米 MiMo | $0.43 | $0.87 | $0.00 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/docs/en-US/price/pay-as-you-go.md) |
+| **mimo-v2.6-flash** | 小米 MiMo | $0.14 | $0.28 | $0.00 | — | [直达](https://mimo.mi.com) | [官方](https://mimo.mi.com/docs/en-US/price/pay-as-you-go.md) |
 | **claude-opus-5-5** | Anthropic | $4 | $20 | $0.20 | 1M | [直达](https://platform.claude.com/settings/billing) | [官方](https://platform.claude.com/docs/en/about-claude/pricing) |
 | **claude-sonnet-5-5** | Anthropic | $2 | $10 | $0.10 | 1M | [直达](https://platform.claude.com/settings/billing) | [官方](https://platform.claude.com/docs/en/about-claude/pricing) |
 | **claude-haiku-5-5** | Anthropic | $0.10 | $0.50 | $0.01 | — | [直达](https://platform.claude.com/settings/billing) | [官方](https://platform.claude.com/docs/en/about-claude/pricing) |
@@ -327,7 +327,7 @@ pnpm check     # 校验数据门禁
 
 - 排行快照共 137 个模型档位，采集于 2026-12-28
 - 套餐条目 123 条，API 价格条目 59 条
-- 最后一次核实：2026-12-28
+- 最后一次核实：2026-12-29
 
 ---
 
