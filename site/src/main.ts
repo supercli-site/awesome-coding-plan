@@ -86,7 +86,11 @@ async function mount() {
     h("span", null, "TokenPlan · SuperCLI"),
     h("span", null, ["汇率 ", money(view.fx.rate), " / USD · ", view.fx.date, " · ",
       h("a", { href: view.fx.sourceUrl, target: "_blank", rel: "noopener noreferrer" }, view.fx.source)]),
-    h("a", { href: "https://supercli.site", target: "_blank", rel: "noopener noreferrer" }, "SuperCLI 主站 ↗"),
+    h("span", null, [
+      h("a", { href: "https://webkubor.online/feedback?project=awesome-coding-plan", target: "_blank", rel: "noopener noreferrer" }, "问题反馈 ↗"),
+      " · ",
+      h("a", { href: "https://supercli.site", target: "_blank", rel: "noopener noreferrer" }, "SuperCLI 主站 ↗"),
+    ]),
   ])]));
 }
 
