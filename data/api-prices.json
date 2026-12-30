@@ -13,7 +13,7 @@
     "context": "1M（最大输出384K）",
     "buyUrl": "https://platform.deepseek.com",
     "sourceUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "platformId": "deepseek"
   },
@@ -30,7 +30,7 @@
     "context": "1M（最大输出384K）",
     "buyUrl": "https://platform.deepseek.com",
     "sourceUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "platformId": "deepseek"
   },
@@ -82,7 +82,7 @@
     "context": "1M",
     "buyUrl": "https://bigmodel.cn/console",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-    "verifiedAt": "2026-12-28",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "platformId": "zhipu"
   },
@@ -99,7 +99,7 @@
     "context": "1M",
     "buyUrl": "https://bigmodel.cn/console",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-    "verifiedAt": "2026-12-28",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "platformId": "zhipu"
   },
@@ -812,7 +812,7 @@
     "multimodal": true,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "notes": null,
     "platformId": "google"
@@ -832,7 +832,7 @@
     "multimodal": true,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "notes": null,
     "platformId": "google"
@@ -992,7 +992,7 @@
     "multimodal": null,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "notes": "Gemini 4 旗舰推理模型；官方标注 Gemini 4 Argon 自 2026-12-15 起自动路由至本模型并按本费率结算。官方公告：2027-01-12 起 Gemini 4 全系缓存写入按所用服务层输入基价的 1.25 倍收费。",
     "platformId": "google"
@@ -1012,7 +1012,7 @@
     "multimodal": null,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "notes": "Gemini 4 高速模型，1M 上下文；Batch/Flex 层输入1.5/输出7.5/缓存命中0.075。官方公告：2027-01-12 起 Gemini 4 全系缓存写入按所用服务层输入基价的 1.25 倍收费。",
     "platformId": "google"
@@ -1032,7 +1032,7 @@
     "multimodal": null,
     "buyUrl": "https://aistudio.google.com/apikey",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "notes": "官方标注免费层 Free of charge；此处为付费层价。Antigravity 免费档当前唯一包含模型。官方公告：2027-01-12 起 Gemini 4 全系缓存写入按所用服务层输入基价的 1.25 倍收费。",
     "platformId": "google"
@@ -1052,7 +1052,7 @@
     "multimodal": true,
     "buyUrl": "https://bigmodel.cn/console",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-    "verifiedAt": "2026-12-28",
+    "verifiedAt": "2026-12-30",
     "confidence": "high",
     "notes": "官方最新模型表首行；与 GLM-5.3 同价，支持图片、视频、文件、文本输入。",
     "platformId": "zhipu"
