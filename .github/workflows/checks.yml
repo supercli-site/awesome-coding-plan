@@ -69,9 +69,17 @@ jobs:
         with:
           name: tokenplan-site
           path: site/dist
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.4.1
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+          cache: pnpm
+      - name: Install analytics browser check
+        run: |
+          pnpm -C site install --frozen-lockfile
+          pnpm -C site exec playwright install --with-deps chromium
       - uses: cloudflare/wrangler-action@v3
         with:
           packageManager: npm
@@ -79,3 +87,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy site/dist --project-name=supercli-plan --branch=main --commit-hash=${{ github.sha }}
+      - name: Verify published site analytics connection
+        run: pnpm -C site check:analytics
+        env:
+          ANALYTICS_EXPECTED_COMMIT: ${{ github.sha }}

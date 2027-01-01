@@ -1,0 +1,82 @@
+import { chromium } from 'playwright'
+
+const siteUrl = 'https://plan.supercli.site'
+const expectedCommit = process.env.ANALYTICS_EXPECTED_COMMIT
+const analyticsUrl = 'https://api.webkubor.online/v1/analytics/events'
+
+if (!expectedCommit) throw new Error('ANALYTICS_EXPECTED_COMMIT is required')
+
+async function waitForDeployment() {
+  const deadline = Date.now() + 120_000
+  let lastCommit = 'unavailable'
+
+  while (Date.now() < deadline) {
+    try {
+      const response = await fetch(new URL('/deployment.json', siteUrl), { cache: 'no-store' })
+      if (response.ok) {
+        const deployment = await response.json()
+        lastCommit = deployment.commit ?? 'missing'
+        if (lastCommit === expectedCommit) return
+      }
+    } catch (error) {
+      lastCommit = error.message
+    }
+    await new Promise((resolve) => setTimeout(resolve, 5000))
+  }
+
+  throw new Error(`Published site did not serve ${expectedCommit}; last commit: ${lastCommit}`)
+}
+
+await waitForDeployment()
+
+const browser = await chromium.launch({ headless: true })
+try {
+  const page = await browser.newPage()
+  const pageErrors = []
+  let interceptedPosts = 0
+  let analyticsResponse
+
+  await page.addInitScript(() => {
+    window.addEventListener('securitypolicyviolation', (event) => {
+      if (event.blockedURI.includes('api.webkubor.online')) {
+        window.__analyticsCspViolations ??= []
+        window.__analyticsCspViolations.push(event.blockedURI)
+      }
+    })
+  })
+  page.on('pageerror', (error) => pageErrors.push(error.message))
+  page.on('response', (response) => {
+    if (response.url() === analyticsUrl && response.request().method() === 'POST') {
+      analyticsResponse = response
+    }
+  })
+  await page.route(analyticsUrl, async (route) => {
+    if (route.request().method() === 'POST') {
+      interceptedPosts += 1
+      const body = route.request().postDataJSON()
+      await route.continue({ postData: JSON.stringify({ ...body, is_probe: true }) })
+      return
+    }
+    await route.continue()
+  })
+
+  const response = await page.goto(siteUrl, { waitUntil: 'networkidle', timeout: 30_000 })
+  if (!response?.ok()) throw new Error(`Published page returned ${response?.status() ?? 'no response'}`)
+  if (new URL(page.url()).hostname !== 'plan.supercli.site') {
+    throw new Error(`Expected production host, got ${page.url()}`)
+  }
+
+  const observedViolations = await page.evaluate(() => window.__analyticsCspViolations ?? [])
+  if (observedViolations.length) throw new Error(`CSP blocked analytics connection: ${observedViolations.join(', ')}`)
+  if (pageErrors.length) throw new Error(`Browser page error: ${pageErrors.join('; ')}`)
+  if (interceptedPosts !== 1) {
+    throw new Error(`Expected one analytics POST, got ${interceptedPosts}`)
+  }
+  if (!analyticsResponse?.ok()) {
+    throw new Error(`Analytics probe failed: HTTP ${analyticsResponse?.status() ?? 'no response'}`)
+  }
+
+  console.log(`Browser analytics check passed for ${expectedCommit}; probe returned HTTP ${analyticsResponse.status()}.`)
+} finally {
+  await browser.close()
+}
