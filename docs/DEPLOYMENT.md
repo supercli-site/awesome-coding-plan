@@ -36,4 +36,4 @@ GitHub production 环境配置 `CLOUDFLARE_API_TOKEN` secret 与 `CLOUDFLARE_ACC
 ## 退回
 
 - 退回上一版：还原出问题的提交并推 main，流水线会重新发布。
-- 退回 Pages：Pages 项目 `supercli-plan` 仍保留，停在迁移前的版本。先停用 `Data checks`，否则下次发布会把域名切回 Worker；再在 Worker 的 Domains 里移除 `plan.supercli.site`，然后在 `supercli.site` 加一条开启代理的 CNAME：`plan` → `supercli-plan.pages.dev`。
+- 退回 Pages：Pages 项目 `supercli-plan` 仍保留，停在迁移前的版本。先停用 `Data checks`，否则下次发布会把域名切回 Worker；再在 Worker 的 Domains 里移除 `plan.supercli.site`，然后在 `supercli.site` 加一条开启代理的 CNAME：`plan` → `supercli-plan.pages.dev`。Pages 项目里的域名绑定已停用，加回记录后运行 `cf pages domains validation retry plan.supercli.site --project-name supercli-plan` 重新验证，状态变成 `active` 才算退回完成。
