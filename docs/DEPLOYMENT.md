@@ -1,7 +1,7 @@
 # TokenPlan 发布与项目边界
 
 - 本仓：`supercli-site/awesome-coding-plan`，公开。站点 `https://plan.supercli.site`。
-- Cloudflare Pages 项目：`supercli-plan`，主干 `main`。
+- Cloudflare Worker：`supercli-plan`，只含静态资源，配置在 `site/cloudflare.config.ts`，主干 `main`。
 - 共用官方数据接口：`https://api.supercli.site/v1`，由独立私有 Worker 项目提供。
 - SuperCLI 主站是另一个仓库与站点（`supercli-site/supercli`、`https://supercli.site`）；本仓不替换它。
 - TokenPlan 浅色为嫩绿，保留 SuperCLI 标志几何和主站链接；主站品牌蓝不受影响。
@@ -27,4 +27,13 @@ pnpm -C site dev
 
 GitHub production 环境配置 `CLOUDFLARE_API_TOKEN` secret 与 `CLOUDFLARE_ACCOUNT_ID` variable；值不进入源码。发布产物的 `/deployment.json` 可回读交付 SHA。
 
+发布命令是 `pnpm -C site exec cf deploy dist`，`cf` 版本固定在 `site/package.json`。本地加 `--dry-run` 可校验配置，不需要凭据。token 需要账号级 Workers Scripts 编辑权限，以及 `supercli.site` 的 Workers Routes 编辑权限。发布后的统计检查会打开正式站，确认提交号、CSP 和统计请求。
+
+响应头在 `public/_headers`，跳转在 `public/_redirects`。未匹配的路径返回首页（200），由 `notFoundHandling` 控制。http 到 https 的 301 是 `supercli.site` 上只匹配 `plan.supercli.site` 的一条 Redirect Rule，不在仓里。
+
 `.research`、`.env*`、`.dev.vars*`、本地日志与凭据不进入公开仓。公开数据只允许已校验的官方渠道来源，社媒采集保持内部使用。
+
+## 退回
+
+- 退回上一版：还原出问题的提交并推 main，流水线会重新发布。
+- 退回 Pages：Pages 项目 `supercli-plan` 仍保留，停在迁移前的版本。先停用 `Data checks`，否则下次发布会把域名切回 Worker；再在 Worker 的 Domains 里移除 `plan.supercli.site`，然后在 `supercli.site` 加一条开启代理的 CNAME：`plan` → `supercli-plan.pages.dev`。

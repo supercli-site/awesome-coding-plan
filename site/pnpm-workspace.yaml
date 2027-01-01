@@ -1,3 +1,4 @@
-# Vite's bundler requires its verified platform binary install step.
+# esbuild 需要校验并安装平台二进制；workerd 只用于本地模拟，发布用不到。
 allowBuilds:
   esbuild: true
+  workerd: false
