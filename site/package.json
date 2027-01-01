@@ -8,11 +8,13 @@
     "dev": "vite",
     "build": "node scripts/check-icons.mjs && vite build && node scripts/prerender.mjs && node scripts/check-icons.mjs --dist",
     "check:icons": "node scripts/check-icons.mjs",
+    "check:analytics": "node scripts/check-analytics.mjs",
     "preview": "vite preview",
     "sync": "node ../scripts/sync-modelgo.mjs && node ../scripts/validate.mjs",
     "check": "node ../scripts/validate.mjs"
   },
   "devDependencies": {
+    "playwright": "^1.66.1",
     "typescript": "^5.9.3",
     "vite": "^7.1.14"
   },
