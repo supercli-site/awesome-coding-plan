@@ -31,19 +31,46 @@ await waitForDeployment()
 
 const browser = await chromium.launch({ headless: true })
 try {
+  async function monitorCsp(page) {
+    await page.addInitScript(() => {
+      window.addEventListener('securitypolicyviolation', (event) => {
+        if (event.blockedURI.includes('api.webkubor.online')) {
+          window.__analyticsCspViolations ??= []
+          window.__analyticsCspViolations.push(event.blockedURI)
+        }
+      })
+    })
+  }
+
+  const negativeControl = await browser.newPage()
+  let blockedRequestCount = 0
+  await monitorCsp(negativeControl)
+  await negativeControl.route(siteUrl, async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: 'text/html',
+      headers: { 'Content-Security-Policy': "default-src 'self'; script-src 'unsafe-inline'; connect-src 'self'" },
+      body: `<script>fetch('${analyticsUrl}', { method: 'POST', mode: 'no-cors' }).catch(() => {})</script>`,
+    })
+  })
+  await negativeControl.route(analyticsUrl, async (route) => {
+    blockedRequestCount += 1
+    await route.abort('blockedbyclient')
+  })
+  await negativeControl.goto(siteUrl)
+  await negativeControl.waitForFunction(() => window.__analyticsCspViolations?.length, undefined, { timeout: 1500 })
+  const negativeControlViolations = await negativeControl.evaluate(() => window.__analyticsCspViolations ?? [])
+  if (!negativeControlViolations.length || blockedRequestCount) {
+    throw new Error('CSP negative control did not detect a blocked analytics connection')
+  }
+  await negativeControl.close()
+
   const page = await browser.newPage()
   const pageErrors = []
   let interceptedPosts = 0
   let analyticsResponse
 
-  await page.addInitScript(() => {
-    window.addEventListener('securitypolicyviolation', (event) => {
-      if (event.blockedURI.includes('api.webkubor.online')) {
-        window.__analyticsCspViolations ??= []
-        window.__analyticsCspViolations.push(event.blockedURI)
-      }
-    })
-  })
+  await monitorCsp(page)
   page.on('pageerror', (error) => pageErrors.push(error.message))
   page.on('response', (response) => {
     if (response.url() === analyticsUrl && response.request().method() === 'POST') {
