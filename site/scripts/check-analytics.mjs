@@ -43,13 +43,18 @@ try {
   }
 
   const negativeControl = await browser.newPage()
+  const siteOrigin = new URL(siteUrl).origin
+  const blockedPolicy = "default-src 'self'; script-src 'unsafe-inline'; connect-src 'self'"
   let blockedRequestCount = 0
   await monitorCsp(negativeControl)
-  await negativeControl.route(siteUrl, async (route) => {
+  await negativeControl.route((url) => {
+    const requestedUrl = new URL(url)
+    return requestedUrl.origin === siteOrigin && requestedUrl.pathname === '/'
+  }, async (route) => {
     await route.fulfill({
       status: 200,
       contentType: 'text/html',
-      headers: { 'Content-Security-Policy': "default-src 'self'; script-src 'unsafe-inline'; connect-src 'self'" },
+      headers: { 'Content-Security-Policy': blockedPolicy },
       body: `<script>fetch('${analyticsUrl}', { method: 'POST', mode: 'no-cors' }).catch(() => {})</script>`,
     })
   })
@@ -57,7 +62,10 @@ try {
     blockedRequestCount += 1
     await route.abort('blockedbyclient')
   })
-  await negativeControl.goto(siteUrl)
+  const negativeResponse = await negativeControl.goto(siteUrl)
+  if (negativeResponse?.headers()['content-security-policy'] !== blockedPolicy) {
+    throw new Error('CSP negative control did not serve the restrictive test policy')
+  }
   await negativeControl.waitForFunction(() => window.__analyticsCspViolations?.length, undefined, { timeout: 1500 })
   const negativeControlViolations = await negativeControl.evaluate(() => window.__analyticsCspViolations ?? [])
   if (!negativeControlViolations.length || blockedRequestCount) {
