@@ -3560,7 +3560,7 @@
     },
     {
       "model": "Grok 4.6 (Xhigh)",
-      "creator": "SpaceXAI",
+      "creator": "SpaceX",
       "openWeights": false,
       "agenticIndex": 52.5,
       "costPerTaskCny": 41.934488,
